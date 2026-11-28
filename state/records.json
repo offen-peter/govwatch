@@ -14511,5 +14511,546 @@
       "solid waste - Solid Waste department staff recognized for service awards",
       "staffing contract - North Carolina Alliance of Public Health Agencies contracted for COSSUP grant peer support services"
     ]
+  },
+  {
+    "_extracted": "2026-11-28",
+    "_source": {
+      "body": "county",
+      "kind": "minutes",
+      "meeting_date": "2026-09-28",
+      "title": "Commissioners minutes 09/28/26",
+      "url": "https://www.transylvaniacounty.org/sites/default/files/departments/administration/minutes/2026-09-28%20reg%20mtg%20_%20PH%20_3_.pdf"
+    },
+    "actions_taken": [
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Variance from Telecommunications Tower Ordinance to construct 330-foot tower",
+        "who": "Duke Energy"
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Approval of Connestee Fire Rescue contract amendment with monthly reimbursement terms",
+        "who": "Connestee Fire Rescue"
+      },
+      {
+        "amount": "$40,000,000",
+        "vote": "unanimous",
+        "what": "Approval of preliminary resolution for installment financing contract (limited obligation bonds) for courthouse",
+        "who": "Transylvania County"
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Approval of Hazard Mitigation Grant Program staff designations",
+        "who": "County emergency management"
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Reappoint Alan Mercaldo to Brevard Board of Adjustment & Appeal",
+        "who": "Alan Mercaldo"
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Reappoint Erik Rasmussen and Jessica Hughey to Parks and Recreation Commission",
+        "who": "Erik Rasmussen, Jessica Hughey"
+      },
+      {
+        "amount": "$1,000,000",
+        "vote": "unanimous",
+        "what": "Approval of resolution for NCDEQ Division of Water Infrastructure funding application",
+        "who": "Brevard High School Sewer Improvements Project"
+      },
+      {
+        "amount": "$1,000,000",
+        "vote": "unanimous",
+        "what": "Approval of resolution for CDBG-I funding application",
+        "who": "Brevard High School Sewer Improvements Project"
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Approval of donation of surplus audio-visual equipment to Transylvania County Schools",
+        "who": "Transylvania County Schools"
+      },
+      {
+        "amount": "$3,000",
+        "vote": "unanimous",
+        "what": "Approval of Health Department grant application to American Lung Association",
+        "who": "Health Department"
+      },
+      {
+        "amount": "$30,000",
+        "vote": "unanimous",
+        "what": "Appropriation for Building, Permitting & Enforcement office security modifications",
+        "who": "Building, Permitting & Enforcement Department"
+      },
+      {
+        "amount": "$7,150",
+        "vote": "unanimous",
+        "what": "Appropriation for Sheriff's Office training software upgrade",
+        "who": "Sheriff's Office"
+      },
+      {
+        "amount": "$105,000",
+        "vote": "unanimous",
+        "what": "Acceptance of Local Law Enforcement Bonus Program",
+        "who": "60 eligible full-time officers"
+      },
+      {
+        "amount": "$5",
+        "vote": "unanimous",
+        "what": "Approval of $5 fee for printed vehicle registration cards",
+        "who": "License Plate Agency"
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Adoption of updated drug and alcohol policy for Transportation Department",
+        "who": "Transportation Department"
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Approval of out-of-state travel for Health Department workforce development director",
+        "who": "Sarah Tennyson Richey"
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Approval of out-of-state travel for DSS Special Counsel",
+        "who": "Jay Taylor"
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Approval of board meeting schedule adjustments for October-December 2026",
+        "who": "Board of Commissioners"
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Approval of Consent Agenda items",
+        "who": "Board of Commissioners"
+      },
+      {
+        "amount": "$20,858.84",
+        "vote": "unanimous",
+        "what": "Tax release and refund report approval",
+        "who": "Tax Administrator"
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Resubmission of federal legislative goals",
+        "who": "Board of Commissioners"
+      }
+    ],
+    "deadlines": [
+      {
+        "date": "2026-09-30",
+        "what": "CDBG-I funding application submission"
+      },
+      {
+        "date": "2026-10-15",
+        "what": "CDBG-I application review comment period"
+      },
+      {
+        "date": "15 business days after public hearing",
+        "what": "CDBG-I written complaints or grievances submission deadline"
+      },
+      {
+        "date": "2026-10-02",
+        "what": "NCACC federal legislative goals submission"
+      },
+      {
+        "date": "2026-11-19 to 2026-11-20",
+        "what": "NCACC Legislative Goals Conference"
+      },
+      {
+        "date": "2026-10-26",
+        "what": "Next regular Board of Commissioners meeting"
+      },
+      {
+        "date": "2026-09-28 at 6:07 p.m.",
+        "what": "Telecommunications tower hearing opening"
+      },
+      {
+        "date": "2026-09-28 at 7:14 p.m.",
+        "what": "CDBG-I public hearing"
+      },
+      {
+        "date": "2026-09-28",
+        "what": "Courthouse financing contract preliminary resolution approval"
+      },
+      {
+        "date": "October 2026",
+        "what": "Final courthouse financing resolution expected return"
+      },
+      {
+        "date": "November 2026",
+        "what": "Courthouse final pricing"
+      },
+      {
+        "date": "December 2026",
+        "what": "Courthouse bond issuance"
+      },
+      {
+        "date": "October-December 2026",
+        "what": "Board meeting schedule revision effective dates"
+      },
+      {
+        "date": "3 years from damage assessment",
+        "what": "FEMA three-year compliance deadline for elevation projects"
+      },
+      {
+        "date": "2028",
+        "what": "School capital project completion target date"
+      }
+    ],
+    "money": [
+      {
+        "amount": "$40,000,000",
+        "fund": "General Fund",
+        "item": "Limited obligation bonds for new courthouse construction and equipment"
+      },
+      {
+        "amount": "$1,000,000",
+        "fund": "NCDEQ Water Infrastructure",
+        "item": "NCDEQ Division of Water Infrastructure funding for Brevard High School Sewer Improvements"
+      },
+      {
+        "amount": "$1,000,000",
+        "fund": "Community Development Block Grant - Infrastructure",
+        "item": "CDBG-I funding for Brevard High School Sewer Improvements"
+      },
+      {
+        "amount": "$19,251.79",
+        "fund": "Tax administration",
+        "item": "Tax releases"
+      },
+      {
+        "amount": "$1,607.05",
+        "fund": "Tax administration",
+        "item": "Tax refunds"
+      },
+      {
+        "amount": "$1,980,000",
+        "fund": "Tourism Development Authority",
+        "item": "Occupancy tax proceeds FY 2025-26"
+      },
+      {
+        "amount": "$7,640,000",
+        "fund": "Local tax revenue",
+        "item": "Tourism generated tax revenue"
+      },
+      {
+        "amount": "$190,000,000",
+        "fund": "County economy",
+        "item": "Tourism economic impact"
+      },
+      {
+        "amount": "$3,000",
+        "fund": "Health Department Communicable Disease Program",
+        "item": "American Lung Association grant"
+      },
+      {
+        "amount": "$30,000",
+        "fund": "Assigned fund balance",
+        "item": "Building, Permitting & Enforcement security modifications"
+      },
+      {
+        "amount": "$7,150",
+        "fund": "DOJ Equitable Sharing Program restricted funds",
+        "item": "Sheriff's Office training software upgrade"
+      },
+      {
+        "amount": "$105,000",
+        "fund": "Session Law 2026-41",
+        "item": "Local Law Enforcement Bonus Program"
+      },
+      {
+        "amount": "$6,578",
+        "fund": "DOJ Equitable Sharing Fund",
+        "item": "Remaining restricted fund balance after software purchase"
+      },
+      {
+        "amount": "$22,000,000",
+        "fund": "School bond",
+        "item": "School bond work at Rosman Area"
+      },
+      {
+        "amount": "$68,000,000",
+        "fund": "School bonds",
+        "item": "School renovations across all public schools"
+      },
+      {
+        "amount": "$62,000,000",
+        "fund": "Grant funding",
+        "item": "School needs-based grant"
+      },
+      {
+        "amount": "$10,730.08",
+        "fund": "County tax revenue",
+        "item": "Estimated net loss in annual tax revenue from HMGP property acquisitions"
+      },
+      {
+        "amount": "$300,000",
+        "fund": "Payment in Lieu of Taxes",
+        "item": "PILT annual funding to Transylvania County"
+      },
+      {
+        "amount": "$10,000,000",
+        "fund": "State infrastructure",
+        "item": "State-reallocated infrastructure funding available"
+      },
+      {
+        "amount": "$2,000,000",
+        "fund": "OSBM",
+        "item": "Emergency Medical Services and fire services reallocated funding"
+      },
+      {
+        "amount": "$2,000,000",
+        "fund": "OSBM",
+        "item": "Blue Ridge Community College Transylvania County campus allocation"
+      },
+      {
+        "amount": "$8,000,000",
+        "fund": "CDBG-DR",
+        "item": "Town of Rosman CDBG-DR funding gap for water and sewer improvements"
+      },
+      {
+        "amount": "$18,000,000",
+        "fund": "Town infrastructure",
+        "item": "Town of Rosman total estimated water and sewer project scope"
+      },
+      {
+        "amount": "$10,000,000",
+        "fund": "NCDEQ CDBG-I",
+        "item": "CDBG-I funding available FY 2026"
+      },
+      {
+        "amount": "$3,000,000",
+        "fund": "NCDEQ CDBG-I",
+        "item": "CDBG-I maximum available grant over three years"
+      },
+      {
+        "amount": "$250,000",
+        "fund": "Tourism Development Authority",
+        "item": "TDA grant programs provided locally"
+      },
+      {
+        "amount": "$71,000",
+        "fund": "Tourism Development Authority",
+        "item": "TDA fund balance increase"
+      }
+    ],
+    "pending": [
+      {
+        "date": "",
+        "next_step": "Architect negotiating with bidders to reduce costs",
+        "what": "Courthouse Public Safety Complex construction bids review"
+      },
+      {
+        "date": "2026-09-30",
+        "next_step": "Submission to State",
+        "what": "CDBG-I funding application for Brevard High School Sewer Improvements"
+      },
+      {
+        "date": "",
+        "next_step": "Submission to State",
+        "what": "NCDEQ funding application for Brevard High School Sewer Improvements"
+      },
+      {
+        "date": "",
+        "next_step": "Coordination with DEQ, engineer, and contractor",
+        "what": "Landfill Cell Expansion stormwater issues resolution"
+      },
+      {
+        "date": "",
+        "next_step": "Board to consider letter of support",
+        "what": "Town of Rosman CDBG-DR funding application"
+      },
+      {
+        "date": "",
+        "next_step": "Review by applicants and property acquisition process",
+        "what": "Hazard Mitigation Grant Program acquisition packages"
+      },
+      {
+        "date": "2028",
+        "next_step": "Continued design, bidding, and construction coordination",
+        "what": "School bond projects remaining work"
+      },
+      {
+        "date": "2026-10-15",
+        "next_step": "Available for review at Administration Building",
+        "what": "CDBG-I application review by public"
+      }
+    ],
+    "public_process": [
+      "Quasi-judicial hearing procedures explained for telecommunications tower variance request",
+      "Public hearing on telecommunications tower variance held with notice requirements met",
+      "Chair McCall explained quasi-judicial hearing requirements for impartial decision makers and conflicts of interest",
+      "County Attorney reviewed variance criteria and evidence standards required by N.C.G.S. \u00a7 160D-705(d)",
+      "Persons testifying were sworn in; evidentiary proceeding followed court-like procedures",
+      "Public comment period held after applicant and expert witness testimony on telecommunications tower variance",
+      "Public hearing on courthouse financing held with 3-minute comment limits",
+      "Public hearing on CDBG-I funding application held to obtain citizens' views and respond to funding proposals",
+      "CDBG-I application to be available for public review at Administration Building after September 30",
+      "Public records request process and 15-business-day response requirement established for CDBG-I complaints",
+      "Public comment period held at regular board meeting with decorum parameters",
+      "Board reviewed concerns raised during public comment regarding Flock ALPR system and surveillance technology",
+      "Commissioner McKelvey acknowledged time and effort of citizens participating in public comment",
+      "City of Brevard received public input regarding Flock cameras before its decision-making process",
+      "Concerns raised about lack of public forum for ALPR program decision-making",
+      "Board discussion of Flock camera transparency portal showing data sharing with 2,612 agencies",
+      "Public records request submitted for system audits",
+      "Closed session held per N.C.G.S. \u00a7 143-318.11(a)(3) for attorney-client privilege",
+      "Closed session minutes sealed until opening would not frustrate purpose of session",
+      "County Attorney addressed Board's legal role regarding allocation of funds to elected officials",
+      "Board approved agenda with no modifications noted",
+      "Public hearing notices and quasi-judicial procedures for variance request complied with applicable law"
+    ],
+    "quotes": [
+      {
+        "speaker": "Chair McCall",
+        "text": "The Board was required to make specific findings of fact based on the evidence presented."
+      },
+      {
+        "speaker": "Vice Chair Chapman",
+        "text": "Approving the variance would increase resiliency, which the Board had sought since Hurricane Helene."
+      },
+      {
+        "speaker": "Owen Carson",
+        "text": "It is a shame that the County is having to try and sequester grant money when the County already had money in hand."
+      },
+      {
+        "speaker": "Commissioner McKelvey",
+        "text": "One man with courage makes the majority."
+      },
+      {
+        "speaker": "County Manager",
+        "text": "Emergency preparedness begins at home; citizens should sustain households for at least 72 hours."
+      }
+    ],
+    "schedule_changes": [
+      "Cancellation of first regular meeting in October 2026",
+      "Cancellation of first regular meeting in November 2026",
+      "Cancellation of second regular meeting in December 2026",
+      "Remaining regular meetings scheduled: October 26 at 6:00 p.m., November 23 at 6:00 p.m., December 14 at 4:00 p.m.",
+      "Swearing-in ceremony and organizational meeting scheduled for Monday, December 7 morning"
+    ],
+    "watchlist_hits": [
+      "landfill - Owen Carson raised concerns about sedimentation from landfill into French Broad River and Browns Mill Creek",
+      "solid waste - Landfill Cell Expansion project stormwater issues coordination with DEQ",
+      "DEQ - Multiple references to Department of Environmental Quality coordination on landfill and water projects",
+      "transfer station - No hits",
+      "leachate - No specific mention, but landfill stormwater conditions referenced",
+      "parcel fee - No hits",
+      "availability fee - No hits",
+      "social services - DSS Special Counsel travel approval for social justice conference",
+      "DSS - DSS Special Counsel Jay Taylor approved for out-of-state travel",
+      "staffing contract - Connestee Fire Rescue contract amendment with monthly payment terms approved",
+      "school bond - Joint School Bond Project Committee meeting scheduled; school capital projects update provided",
+      "Joint School Bond Project Committee - Quarterly meeting required, scheduled following next day",
+      "vestibule - No hits",
+      "capital improvement plan - Monthly capital updates provided for school and countywide projects",
+      "courthouse - $40 million limited obligation bonds approved for new courthouse construction at 120 Public Safety Way",
+      "tax rate - No specific tax rate changes proposed; occupancy tax rate noted as 5%",
+      "revenue neutral - Finance Director explained limited obligation bonds do not pledge unlimited taxing power",
+      "fund balance - Building Permitting office security modifications funded from assigned fund balance exceeding $500,000",
+      "SNAP - Supplemental Nutrition Assistance Program payment error rate extension discussed; potential impact on county budgets",
+      "teacher supplement - No hits",
+      "average daily membership - No hits",
+      "public comment - Multiple public comment periods held; decorum and 3-minute limits enforced",
+      "decorum - Chair McCall set parameters for public comment limiting speakers to 3 minutes",
+      "closed session - Board entered closed session per N.C.G.S. \u00a7 143-318.11(a)(3) for attorney-client privilege",
+      "open meetings - Board returned to open session at 7:45 p.m.",
+      "public records - Public records request submitted for ALPR system audits",
+      "agenda modification - No agenda modifications made at meeting",
+      "stormwater - Landfill Cell Expansion stormwater conditions coordination with DEQ",
+      "steep slope - No specific hits; telecommunications tower topography discussed",
+      "homelessness - No specific hits",
+      "affordable housing - Brevard System Housing Projects design and construction referenced",
+      "rezoning - No hits",
+      "conditional use - No hits"
+    ]
+  },
+  {
+    "_extracted": "2026-11-28",
+    "_source": {
+      "body": "county",
+      "kind": "notice",
+      "meeting_date": "2026-11-28",
+      "title": "County news and public notices",
+      "url": "https://www.transylvaniacounty.org/news"
+    },
+    "actions_taken": [],
+    "deadlines": [
+      {
+        "date": "2026-12-08",
+        "what": "DSS office closure for professional development"
+      },
+      {
+        "date": "2027-02-09",
+        "what": "Board of Health next regular meeting"
+      },
+      {
+        "date": "2026-11-23",
+        "what": "Board of Commissioners regular meeting"
+      },
+      {
+        "date": "2026-11-05",
+        "what": "Local Emergency Planning Committee meeting"
+      },
+      {
+        "date": "2026-09-29",
+        "what": "Joint School Bond Project Committee meeting"
+      },
+      {
+        "date": "2026-09-28",
+        "what": "Public hearing on courthouse installment financing"
+      },
+      {
+        "date": "2026-09-28",
+        "what": "Public hearing on Community Development Act funding"
+      }
+    ],
+    "money": [],
+    "pending": [],
+    "public_process": [
+      "Library Board of Trustees meeting cancelled due to lack of quorum on November 19, 2026",
+      "Board of County Commissioners meeting cancelled on November 9, 2026",
+      "Board of Health meeting cancelled on November 10, 2026",
+      "Board of County Commissioners meeting cancelled on October 12, 2026",
+      "Board of County Commissioners meeting cancelled on September 14, 2026",
+      "Notice of quorum possibly present at September 29, 2026 event",
+      "Public hearing notice for courthouse installment financing",
+      "Public hearing notice for Community Development Act funding application",
+      "Public hearing notice for telecommunications tower variance requests",
+      "Notice of quorum possibly attending August 31, 2026 informational meeting"
+    ],
+    "quotes": [],
+    "schedule_changes": [
+      "Library Board of Trustees meeting cancelled November 19, 2026 - lack of quorum",
+      "Board of Commissioners meeting cancelled November 9, 2026 - rescheduled to November 23, 2026",
+      "Board of Health meeting cancelled November 10, 2026 - next meeting February 9, 2027",
+      "Board of Commissioners meeting cancelled October 12, 2026 - rescheduled to October 26, 2026",
+      "Board of Commissioners meeting cancelled September 14, 2026 - rescheduled to September 28, 2026",
+      "Public Transportation Fixed Route ending early October 5, 2026 at 1pm",
+      "See Off Solid Waste Collection Center closure August 17, 2026 at noon for facility maintenance"
+    ],
+    "watchlist_hits": [
+      "solid waste",
+      "DSS",
+      "social services",
+      "Joint School Bond Project Committee",
+      "school bond",
+      "courthouse",
+      "public comment"
+    ]
   }
 ]

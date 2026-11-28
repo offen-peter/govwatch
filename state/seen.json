@@ -47,6 +47,14 @@
     "title": "School board candidates discuss funding, declin\u2026",
     "url": "https://www.transylvaniatimes.com/education/school-board-candidates-discuss-funding-declining-enrollment/article_0dbcd779-4244-48e5-a9a4-7988facc4f5c.html"
   },
+  "033b262d99064480": {
+    "body": "county",
+    "first_seen": "2026-11-28",
+    "kind": "minutes",
+    "meeting_date": "2026-09-28",
+    "title": "Commissioners minutes 09/28/26",
+    "url": "https://www.transylvaniacounty.org/sites/default/files/departments/administration/minutes/2026-09-28%20reg%20mtg%20_%20PH%20_3_.pdf"
+  },
   "0359f70f2ee12321": {
     "body": "press",
     "first_seen": "2026-08-23",
@@ -414,6 +422,14 @@
     "meeting_date": "2026-10-14",
     "title": "City Council Parks, Trails & Recreation Committee 2026-10-14: Notice",
     "url": "https://brevardnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7444,plainText=false)"
+  },
+  "4c2493dd72b607ec": {
+    "body": "county",
+    "first_seen": "2026-11-28",
+    "kind": "notice",
+    "meeting_date": "2026-11-28",
+    "title": "County news and public notices",
+    "url": "https://www.transylvaniacounty.org/news"
   },
   "4f5e5416cfee5e27": {
     "body": "county",
