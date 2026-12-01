@@ -303,6 +303,14 @@
     "title": "Commissioners minutes 06/02/26",
     "url": "https://www.transylvaniacounty.org/sites/default/files/departments/administration/minutes/2026-06-02%20Budget%20Workshop.pdf"
   },
+  "32783e01e665788c": {
+    "body": "city",
+    "first_seen": "2026-12-01",
+    "kind": "agenda",
+    "meeting_date": "2026-12-02",
+    "title": "City Council Public Works & Utilities Committee 2026-12-02: Agenda",
+    "url": "https://brevardnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7490,plainText=false)"
+  },
   "33766ee322dd9774": {
     "body": "city",
     "first_seen": "2026-08-21",

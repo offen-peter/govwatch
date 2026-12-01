@@ -15052,5 +15052,55 @@
       "courthouse",
       "public comment"
     ]
+  },
+  {
+    "_extracted": "2026-12-01",
+    "_source": {
+      "body": "city",
+      "kind": "agenda",
+      "meeting_date": "2026-12-02",
+      "title": "City Council Public Works & Utilities Committee 2026-12-02: Agenda",
+      "url": "https://brevardnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7490,plainText=false)"
+    },
+    "actions_taken": [],
+    "deadlines": [
+      {
+        "date": "2026-01-06",
+        "what": "Next Public Works & Utilities Committee meeting"
+      }
+    ],
+    "money": [],
+    "pending": [
+      {
+        "date": "2026-12-02",
+        "next_step": "Project update discussion",
+        "what": "Hillview Street Culvert Update"
+      },
+      {
+        "date": "2026-12-02",
+        "next_step": "Project update discussion",
+        "what": "Water Treatment Plant Renovation Update"
+      },
+      {
+        "date": "2026-12-02",
+        "next_step": "Project update discussion",
+        "what": "Sewer Lift Station Rehabilitation Update"
+      },
+      {
+        "date": "2026-12-02",
+        "next_step": "Initial discussion",
+        "what": "New Stormwater Fee"
+      }
+    ],
+    "public_process": [
+      "Public Comments section on agenda",
+      "Agenda posted on website and bulletin board on 11/25/2026",
+      "Agenda forwarded to media and Sunshine List on 11/25/2026"
+    ],
+    "quotes": [],
+    "schedule_changes": [],
+    "watchlist_hits": [
+      "stormwater"
+    ]
   }
 ]
