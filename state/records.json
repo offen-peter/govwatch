@@ -15102,5 +15102,87 @@
     "watchlist_hits": [
       "stormwater"
     ]
+  },
+  {
+    "_extracted": "2026-12-03",
+    "_source": {
+      "body": "county",
+      "kind": "notice",
+      "meeting_date": "2026-12-03",
+      "title": "County news and public notices",
+      "url": "https://www.transylvaniacounty.org/news"
+    },
+    "actions_taken": [],
+    "deadlines": [
+      {
+        "date": "2026-12-08",
+        "what": "Transylvania SWCD Board of Supervisors special called meeting"
+      },
+      {
+        "date": "2026-12-08",
+        "what": "Department of Social Services office closure for professional development"
+      },
+      {
+        "date": "2027-02-09",
+        "what": "Board of Health next regular meeting"
+      },
+      {
+        "date": "2026-11-23",
+        "what": "Board of Commissioners regular meeting"
+      },
+      {
+        "date": "2026-11-05",
+        "what": "Local Emergency Planning Committee meeting"
+      },
+      {
+        "date": "2026-09-29",
+        "what": "Joint School Bond Project Committee meeting"
+      },
+      {
+        "date": "2026-09-28",
+        "what": "Public hearing on courthouse installment financing"
+      },
+      {
+        "date": "2026-09-28",
+        "what": "Public hearing on House and Community Development Act funding application"
+      },
+      {
+        "date": "",
+        "what": "Public hearing on telecommunications tower ordinance variance requests"
+      }
+    ],
+    "money": [],
+    "pending": [],
+    "public_process": [
+      "Transylvania SWCD Board of Supervisors December 17th meeting cancelled; special called meeting scheduled December 8 at 5:00pm at 106 E. Morgan St.",
+      "Library Board of Trustees meeting cancelled November 19 due to lack of quorum",
+      "Board of Health meeting cancelled November 10, 2026",
+      "Board of County Commissioners meeting cancelled November 9, 2026",
+      "Board of Commissioners seeking applications to citizen advisory councils",
+      "Groundbreaking ceremony notice for Rosman Area School Bond Projects",
+      "Notice of quorum of Board of Commissioners may or may not attend September 29, 2026 event 11:00 AM - 11:30 AM",
+      "Joint School Bond Project Committee notice for meeting September 29, 2026 at 5:00 p.m. to receive updates on bond-funded projects",
+      "Public hearings scheduled for September 28, 2026 on courthouse financing and Community Development Act funding application",
+      "Board of County Commissioners meeting cancelled September 14, 2026",
+      "Notice that quorum of Board of Commissioners may or may not be in attendance at August 31, 2026 event regarding In The Loop Downtown Brevard Circulation Study"
+    ],
+    "quotes": [],
+    "schedule_changes": [
+      "Transylvania SWCD Board of Supervisors December 17th regular meeting cancelled; special called meeting scheduled for December 8 at 5:00pm",
+      "Library Board of Trustees meeting cancelled November 19, 2026 due to lack of quorum",
+      "Board of Health regular meeting cancelled November 10, 2026; next regular meeting scheduled for February 9, 2027 at 6:00 p.m.",
+      "Board of County Commissioners regular meeting cancelled November 9, 2026; next regular meeting scheduled for November 23, 2026 at 6:00 p.m.",
+      "Board of County Commissioners regular meeting cancelled October 12, 2026; next regular meeting scheduled for October 26, 2026 at 6:00 p.m.",
+      "Public Transportation Fixed Route service ending at 1pm on October 5, 2026",
+      "Board of County Commissioners regular meeting cancelled September 14, 2026; next regular meeting scheduled for September 28, 2026 at 6:00 p.m."
+    ],
+    "watchlist_hits": [
+      "Joint School Bond Project Committee",
+      "school bond",
+      "courthouse",
+      "social services",
+      "DSS",
+      "affordable housing"
+    ]
   }
 ]
