@@ -287,6 +287,14 @@
     "title": "City Council Rosenwald Community Advisory Board 2026-08-20: Agenda",
     "url": "https://brevardnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7378,plainText=false)"
   },
+  "2abb82f5bb733700": {
+    "body": "city",
+    "first_seen": "2026-12-04",
+    "kind": "agenda",
+    "meeting_date": "2026-12-09",
+    "title": "City Council Downtown Master Plan Committee 2026-12-09: Agenda",
+    "url": "https://brevardnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7499,plainText=false)"
+  },
   "2e185ac88b1233c6": {
     "body": "city",
     "first_seen": "2026-09-04",
@@ -591,6 +599,14 @@
     "title": "Commissioners minutes 07/13/26",
     "url": "https://www.transylvaniacounty.org/sites/default/files/departments/administration/minutes/2026-07-13%20reg%20mtg.pdf"
   },
+  "6a129f2151c3aa81": {
+    "body": "city",
+    "first_seen": "2026-12-04",
+    "kind": "agenda",
+    "meeting_date": "2026-12-07",
+    "title": "City Council 2026-12-07: Agenda Packet",
+    "url": "https://brevardnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7498,plainText=false)"
+  },
   "6b223ca4cad7f876": {
     "body": "city",
     "first_seen": "2026-08-14",
@@ -830,6 +846,14 @@
     "meeting_date": "2026-11-12",
     "title": "**RESCHEDULED** City Council Rosenwald Community Advisory Board 2026-11-12: Notice",
     "url": "https://brevardnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7466,plainText=false)"
+  },
+  "b264fff035ef7d20": {
+    "body": "city",
+    "first_seen": "2026-12-04",
+    "kind": "agenda",
+    "meeting_date": "2026-12-07",
+    "title": "City Council 2026-12-07: Agenda",
+    "url": "https://brevardnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7495,plainText=false)"
   },
   "b5035c10a61d45c2": {
     "body": "city",

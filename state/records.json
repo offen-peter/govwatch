@@ -15184,5 +15184,362 @@
       "DSS",
       "affordable housing"
     ]
+  },
+  {
+    "_extracted": "2026-12-04",
+    "_source": {
+      "body": "city",
+      "kind": "agenda",
+      "meeting_date": "2026-12-09",
+      "title": "City Council Downtown Master Plan Committee 2026-12-09: Agenda",
+      "url": "https://brevardnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7499,plainText=false)"
+    },
+    "actions_taken": [],
+    "deadlines": [
+      {
+        "date": "2027-01-13",
+        "what": "Next Downtown Advisory Committee meeting"
+      }
+    ],
+    "money": [],
+    "pending": [
+      {
+        "date": "",
+        "next_step": "discussion",
+        "what": "Co-Ed Theater update"
+      },
+      {
+        "date": "",
+        "next_step": "progress report",
+        "what": "Grants for Downtown Master Plan Implementation"
+      },
+      {
+        "date": "",
+        "next_step": "discussion",
+        "what": "Public Art Application for 209 N. Caldwell St."
+      },
+      {
+        "date": "",
+        "next_step": "discussion",
+        "what": "Parking Study Results"
+      }
+    ],
+    "public_process": [
+      "Public Comments section on agenda",
+      "Agenda posted to website and bulletin board on 12/4/2026",
+      "Agenda forwarded to media and Sunshine List on 12/4/2026"
+    ],
+    "quotes": [],
+    "schedule_changes": [],
+    "watchlist_hits": []
+  },
+  {
+    "_extracted": "2026-12-04",
+    "_source": {
+      "body": "city",
+      "kind": "agenda",
+      "meeting_date": "2026-12-07",
+      "title": "City Council 2026-12-07: Agenda",
+      "url": "https://brevardnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7495,plainText=false)"
+    },
+    "actions_taken": [],
+    "deadlines": [
+      {
+        "date": "2026-12-05",
+        "what": "Agenda packet materials posted"
+      },
+      {
+        "date": "2026-12-07",
+        "what": "City Council Regular Meeting"
+      }
+    ],
+    "money": [
+      {
+        "amount": "$5,000,000",
+        "fund": "",
+        "item": "Capital Project Amendment - WWTP Improvements"
+      }
+    ],
+    "pending": [
+      {
+        "date": "2026-12-07",
+        "next_step": "Public hearing",
+        "what": "Proposed Amendment to City of Brevard Unified Development Ordinance Chapters 1, 2, 3, 12 and 19 - No-Impact Home-Based Businesses"
+      },
+      {
+        "date": "2026-12-07",
+        "next_step": "Consent agenda consideration",
+        "what": "Corrected Amendment to City of Brevard Traffic Schedule - Right Turn Only, Probart/Caldwell Intersection"
+      },
+      {
+        "date": "2026-12-07",
+        "next_step": "Consent agenda consideration",
+        "what": "Resolution Directing Clerk to Investigate Sufficiency of Petition for Annexation - Vergara & Cipriano, 1410 Old Hendersonville Hwy."
+      },
+      {
+        "date": "2026-12-07",
+        "next_step": "Consent agenda consideration",
+        "what": "Resolution Directing Clerk to Investigate Sufficiency of Petition for Annexation - Magin and Noble, 160 Hampton Rd."
+      },
+      {
+        "date": "2026-12-07",
+        "next_step": "Consent agenda consideration",
+        "what": "Capital Project Amendment - WWTP Improvements"
+      },
+      {
+        "date": "2026-12-07",
+        "next_step": "Unfinished business consideration",
+        "what": "Request for Modification to the City of Brevard Extraterritorial Jurisdiction (ETJ)"
+      },
+      {
+        "date": "2026-12-07",
+        "next_step": "Unfinished business consideration",
+        "what": "Proposed Amendment to the Official Zoning Map of the City of Brevard - 84 Georgia Hill St., PIN 8586-21-7170-000"
+      },
+      {
+        "date": "2026-12-07",
+        "next_step": "Unfinished business consideration",
+        "what": "Proposed Amendments to City of Brevard Unified Development Ordinance Chapter 5 - Glazing and Fenestration"
+      },
+      {
+        "date": "2026-12-07",
+        "next_step": "New business consideration",
+        "what": "Appointment of At-Large Member to the Ecusta Trail Advisory Board"
+      },
+      {
+        "date": "2026-12-07",
+        "next_step": "New business consideration",
+        "what": "Adoption of City Council 2027 Meeting Schedule"
+      }
+    ],
+    "public_process": [
+      "Public hearing on proposed amendment to Unified Development Ordinance Chapters 1, 2, 3, 12 and 19 - No-Impact Home-Based Businesses scheduled",
+      "Agenda posted on City website December 3, 2026",
+      "Agenda packet materials posted Thursday afternoon prior to Monday meeting on cityofbrevard.com under 'Your Government' then 'Agenda Packets'",
+      "Meeting will be livestreamed on City of Brevard YouTube channel",
+      "Public comments section on agenda"
+    ],
+    "quotes": [],
+    "schedule_changes": [
+      "Amendment to 2026 City Council Meeting Schedule - Cancel December 21, 2026 Meeting",
+      "Adoption of City Council 2027 Meeting Schedule"
+    ],
+    "watchlist_hits": [
+      "rezoning",
+      "conditional use"
+    ]
+  },
+  {
+    "_extracted": "2026-12-04",
+    "_source": {
+      "body": "city",
+      "kind": "agenda",
+      "meeting_date": "2026-12-07",
+      "title": "City Council 2026-12-07: Agenda Packet",
+      "url": "https://brevardnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7498,plainText=false)"
+    },
+    "actions_taken": [
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Approval of Agenda",
+        "who": ""
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Approval of November 16, 2026 Regular Meeting Minutes",
+        "who": ""
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Tax Settlement Report \u2013 October 2026 (Consent)",
+        "who": ""
+      },
+      {
+        "amount": "$88,900 total transfer ($47,500 to General Fund, $41,400 to Water and Sewer Fund)",
+        "vote": "unanimous",
+        "what": "Fund 82 Project Amendment (Ordinance 2026-48)",
+        "who": ""
+      },
+      {
+        "amount": "$47,500 General Fund, $41,400 Water and Sewer Fund",
+        "vote": "unanimous",
+        "what": "FY 2026-2027 Budget Amendment (Ordinance 2026-49) - Fund 82 Balance allocation",
+        "who": ""
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Housing Committee Meeting Minutes \u2013 September 15, 2026 (Consent)",
+        "who": ""
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Public Works and Utilities Committee Meeting Minutes \u2013 October 7, 2026 (Consent)",
+        "who": ""
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Amendment to UDO Chapter 16 regarding Site-Specific Vesting Plans",
+        "who": "Baker moved, Wise seconded"
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Approval of recommended architectural firms for Co-Ed Cinema Renovation (LaBella Associates, Form and Function Architecture, AB Group)",
+        "who": "Wise moved, Baker seconded"
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Resolution 2026-59 - Designer Selection for Co-Ed Cinema Renovation per Mini Brooks Act",
+        "who": ""
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Tabled ETJ Removal Request - Rogers property, 55 Grey Havens Drive pending policy formalization",
+        "who": "Baker moved, Daniel seconded"
+      },
+      {
+        "amount": "$5,000,000",
+        "vote": "",
+        "what": "Capital Project Amendment - WWTP Improvements (Ordinance 2026-32) $5,000,000 principal forgiveness funding",
+        "who": ""
+      }
+    ],
+    "deadlines": [
+      {
+        "date": "December 7, 2026 (conducted)",
+        "what": "Public hearing on Proposed Amendment to UDO Chapters 2, 3, 12 and 19 - No-Impact Home-Based Businesses"
+      },
+      {
+        "date": "December 7, 2026 (conducted as consent item)",
+        "what": "Public hearing on Corrected Amendment to Traffic Schedule - Right Turn Only, Probart/Caldwell Intersection"
+      },
+      {
+        "date": "Petition received November 12, 2026; investigation to be completed",
+        "what": "Public hearing on Annexation Petition - Vergara & Cipriano, 1410 Old Hendersonville Hwy"
+      },
+      {
+        "date": "Petition received November 12, 2026; investigation to be completed",
+        "what": "Public hearing on Annexation Petition - Magin and Noble, 160 Hampton Rd"
+      }
+    ],
+    "money": [
+      {
+        "amount": "$47,500",
+        "fund": "General Fund",
+        "item": "Fund 82 Transfer to General Fund"
+      },
+      {
+        "amount": "$41,400",
+        "fund": "Water and Sewer Utility Fund",
+        "item": "Fund 82 Transfer to Water and Sewer Fund"
+      },
+      {
+        "amount": "$14,000",
+        "fund": "General Fund",
+        "item": "Speed humps on Carolina Avenue"
+      },
+      {
+        "amount": "$8,500",
+        "fund": "General Fund",
+        "item": "Supplementary paving on Carver Street"
+      },
+      {
+        "amount": "$25,000",
+        "fund": "General Fund",
+        "item": "Removal of telephone pole on Carver Street"
+      },
+      {
+        "amount": "$41,369",
+        "fund": "Water and Sewer Utility Fund",
+        "item": "Sewer extension on Cashiers Valley Road (affordable housing)"
+      },
+      {
+        "amount": "$5,000,000",
+        "fund": "NCDEQ SRF-W-HEL-0027 funding",
+        "item": "WWTP Improvements - Capital Project Amendment"
+      },
+      {
+        "amount": "$14,805,000",
+        "fund": "Various (SRF and professional services)",
+        "item": "Total WWTP Project Appropriation"
+      },
+      {
+        "amount": "$1,083,000 budgeted; $88,900 reduction",
+        "fund": "Fund 82 Rosenwald",
+        "item": "Silversteen Park"
+      }
+    ],
+    "pending": [
+      {
+        "date": "Next regular meeting (not specified in agenda)",
+        "next_step": "Council to consider ETJ Removal Policy and utility service agreement at next meeting",
+        "what": "ETJ Removal Request - Rogers property, 55 Grey Havens Drive"
+      },
+      {
+        "date": "Next regular meeting (not specified in agenda)",
+        "next_step": "Provide clarification on permitting process at next meeting",
+        "what": "Staff investigation of three single-family homes in NMX zoning district on Georgia Hill Street"
+      },
+      {
+        "date": "December 7, 2026 or later",
+        "next_step": "Public hearing conducted November 16, 2026; Council decision pending",
+        "what": "Rezoning of 84 Georgia Hill Street from NMX to GR-8"
+      }
+    ],
+    "public_process": [
+      "Public comment period held at November 16, 2026 meeting on Rosenwald rezoning and infrastructure issues",
+      "Comments received regarding political sign placement, property tax burden, planning department concerns, Habitat for Humanity projects",
+      "Concerns raised about neighborhood notification and community participation in development projects",
+      "Extensive comments on Pinnacle Road property rights and access issues",
+      "Planning Department to provide transparency on building permit standards application",
+      "Staff to formalize ETJ Removal Policy and utility service agreements pending Council approval",
+      "Livestreaming available on City of Brevard YouTube channel",
+      "Agenda materials posted on City website by Thursday prior to Monday meeting",
+      "Public hearing notices published in advance",
+      "Council to revisit communication with neighborhoods, particularly Probart Street residents regarding housing projects"
+    ],
+    "quotes": [
+      {
+        "speaker": "Rodney Locks, South Rice Street",
+        "text": "Can you give us an update on outstanding affordable housing projects and economic development?"
+      },
+      {
+        "speaker": "Sasha Jones, Probart Street",
+        "text": "Habitat projects lack thoughtful community participation and neighborhood buy-in from start."
+      },
+      {
+        "speaker": "Joe Phillips, White Oak Lane",
+        "text": "City issued land disturbance permit while site plan under review, violating normal approval procedures."
+      }
+    ],
+    "schedule_changes": [
+      {
+        "change": "Canceled December 21, 2026 City Council Regular Meeting",
+        "reason": "No urgent items requiring Council action identified"
+      },
+      {
+        "change": "2027 Meeting Schedule adopted",
+        "details": "Includes Ecusta Trail Strategic Planning Session on January 29, 2027; Priority Setting Retreat February 25-26, 2027 (no meeting March 1); Budget Workshop April 2, 2027 (no meeting April 5)"
+      }
+    ],
+    "watchlist_hits": [
+      "affordable housing - multiple references to Rosenwald housing projects, Habitat for Humanity multi-unit development on Probart Street, sewer extension on Cashiers Valley Road for affordable housing",
+      "rezoning - Georgia Hill Street rezoning request from NMX to GR-8 discussed and recommended for denial by Planning Board",
+      "conditional use - referenced in context of UDO amendments",
+      "capital improvement plan - Fund 82 amendments for Silversteen Park, WWTP improvements discussed",
+      "stormwater - extensive discussion of slope violations, grading issues, drainage concerns on Habitat project site",
+      "steep slope - 40% and 85% slopes cited in development inspection discussion",
+      "public comment - extensive public comment period documented",
+      "decorum - Council acknowledging appreciation for all comments regardless of presentation method",
+      "open meetings - livestreaming provided, public access to council chambers"
+    ]
   }
 ]
