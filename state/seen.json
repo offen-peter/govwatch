@@ -191,6 +191,14 @@
     "title": "County OKs new tower to improve emergency communications",
     "url": "https://www.transylvaniatimes.com/news/county-oks-new-tower-to-improve-emergency-communications/article_2c9c5309-2297-4900-863d-47360fbfd6d5.html"
   },
+  "193ebf3f0d4aa0d3": {
+    "body": "schools",
+    "first_seen": "2026-12-08",
+    "kind": "packet",
+    "meeting_date": "2026-12-07",
+    "title": "Special Called Meeting",
+    "url": "https://transylvania.schoolboard.net/node/7368"
+  },
   "19b890f036601fcc": {
     "body": "press",
     "first_seen": "2026-10-29",
@@ -1046,6 +1054,14 @@
     "meeting_date": "2026-11-23",
     "title": "Commissioners agenda 11/23/26",
     "url": "https://www.transylvaniacounty.org/sites/default/files/departments/administration/agendas/2026-11-23%20BOC%20Agenda.pdf"
+  },
+  "e8528b75fd77ea02": {
+    "body": "county",
+    "first_seen": "2026-12-08",
+    "kind": "notice",
+    "meeting_date": "2026-12-08",
+    "title": "County news and public notices",
+    "url": "https://www.transylvaniacounty.org/news"
   },
   "eb48edf1bd01bd97": {
     "body": "city",

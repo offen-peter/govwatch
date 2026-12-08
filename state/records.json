@@ -15541,5 +15541,94 @@
       "decorum - Council acknowledging appreciation for all comments regardless of presentation method",
       "open meetings - livestreaming provided, public access to council chambers"
     ]
+  },
+  {
+    "_extracted": "2026-12-08",
+    "_source": {
+      "body": "schools",
+      "kind": "packet",
+      "meeting_date": "2026-12-07",
+      "title": "Special Called Meeting",
+      "url": "https://transylvania.schoolboard.net/node/7368"
+    },
+    "actions_taken": [
+      {
+        "amount": "",
+        "vote": "",
+        "what": "Oath of Office administered to newly elected Board Members Bonnie Kelley and John Lanier",
+        "who": "Kristi Brown, Clerk of Superior Court"
+      }
+    ],
+    "deadlines": [
+      {
+        "date": "2026-12-07 at 9:00 a.m.",
+        "what": "Special Called Meeting - Oath of Office and organizational meeting"
+      }
+    ],
+    "money": [],
+    "pending": [
+      {
+        "date": "2026-12-07",
+        "next_step": "Board may take action to elect officers",
+        "what": "Election of Chair and Vice Chair for 2026"
+      }
+    ],
+    "public_process": [
+      "Notice to public published regarding special called meeting",
+      "Oath of office ceremony and election of officers portions open to public",
+      "Doors open at 8:30 a.m.",
+      "Meeting held in Boardroom of Morris Education Center, 225 Rosenwald Lane, Brevard"
+    ],
+    "quotes": [],
+    "schedule_changes": [],
+    "watchlist_hits": []
+  },
+  {
+    "_extracted": "2026-12-08",
+    "_source": {
+      "body": "county",
+      "kind": "notice",
+      "meeting_date": "2026-12-08",
+      "title": "County news and public notices",
+      "url": "https://www.transylvaniacounty.org/news"
+    },
+    "actions_taken": [],
+    "deadlines": [
+      {
+        "date": "2026-12-18",
+        "what": "County offices and public buildings close early; Solid Waste Landfill and Convenience Centers close"
+      },
+      {
+        "date": "2026-12-08",
+        "what": "Department of Social Services offices closed for professional development"
+      }
+    ],
+    "money": [],
+    "pending": [],
+    "public_process": [
+      "Notice to Public regarding County offices closure for Annual Employee Holiday Luncheon",
+      "Notice to Public regarding Social Services Office closure",
+      "Public hearing notice regarding Coastal Affordable Senior Housing Foundation, Inc."
+    ],
+    "quotes": [],
+    "schedule_changes": [
+      "Transylvania SWCD Board of Supervisors December 17th meeting CANCELLED; special called meeting on December 8 at 5:00pm",
+      "Library Board of Trustees meeting November 19 cancelled due to lack of quorum",
+      "Board of Health regular meeting November 10, 2026 cancelled; next meeting February 9, 2027",
+      "Board of County Commissioners regular meeting November 9, 2026 cancelled; next meeting November 23, 2026",
+      "Board of County Commissioners October 12, 2026 regular meeting cancelled; next meeting October 26, 2026",
+      "Board of County Commissioners September 14, 2026 regular meeting cancelled; next meeting September 28, 2026"
+    ],
+    "watchlist_hits": [
+      "landfill",
+      "solid waste",
+      "DSS",
+      "social services",
+      "school bond",
+      "Joint School Bond Project Committee",
+      "courthouse",
+      "public comment",
+      "affordable housing"
+    ]
   }
 ]
