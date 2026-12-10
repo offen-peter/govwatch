@@ -15630,5 +15630,81 @@
       "public comment",
       "affordable housing"
     ]
+  },
+  {
+    "_extracted": "2026-12-10",
+    "_source": {
+      "body": "schools",
+      "kind": "packet",
+      "meeting_date": "2026-12-14",
+      "title": "Regular Meeting",
+      "url": "https://transylvania.schoolboard.net/node/7339"
+    },
+    "actions_taken": [
+      {
+        "amount": "",
+        "vote": "",
+        "what": "Approval of Agenda",
+        "who": "School Board"
+      },
+      {
+        "amount": "",
+        "vote": "",
+        "what": "Approval of Consent Agenda items: Closed Minutes (September 21, 2026 and November 6, 2026), Personnel Report, FY27 Budget Amendment No. 1, Square 9 Softworks Professional Services Master Agreement",
+        "who": "School Board"
+      }
+    ],
+    "deadlines": [
+      {
+        "date": "December 18, 2026",
+        "what": "Early Dismissal"
+      },
+      {
+        "date": "December 21, 2026 - January 1, 2027",
+        "what": "Winter Break"
+      },
+      {
+        "date": "January 15, 2027",
+        "what": "End of Semester 1"
+      },
+      {
+        "date": "January 25, 2027",
+        "what": "Report Card 2 Issued"
+      },
+      {
+        "date": "March 2027",
+        "what": "HOSA State Competition"
+      }
+    ],
+    "money": [],
+    "pending": [
+      {
+        "date": "January 2027",
+        "next_step": "Board approval sought at January BOE Meeting",
+        "what": "School Improvement Plans - first-read information"
+      },
+      {
+        "date": "",
+        "next_step": "Approval anticipated at later meeting",
+        "what": "49 policies and 2 resolutions from 2026 Special Custom Update, Fall 2026 Custom Updates, and Board Counsel - first-read information"
+      }
+    ],
+    "public_process": [
+      "Meeting is open to the public and will be livestreamed on YouTube",
+      "Public comment session held with sign-up sheet available 30 minutes before meeting",
+      "Each speaker receives 3 minutes; session not to exceed 30 minutes total except by majority Board vote",
+      "Board will not respond to individuals during public comment except to request clarification",
+      "Personal attacks on school employees or Board Members prohibited",
+      "Policy 2310 (Public Participation at Board Meetings) and Policy 2300 (Board Meetings subsection D.3) govern procedures",
+      "Policy 2300 updated to require posting of meeting schedule on school system's website"
+    ],
+    "quotes": [],
+    "schedule_changes": [
+      "Regular meeting held one week early to accommodate District's Winter Break"
+    ],
+    "watchlist_hits": [
+      "Joint School Bond Project Committee",
+      "Joint School Bond and North Carolina Education Lottery Grant Projects"
+    ]
   }
 ]
