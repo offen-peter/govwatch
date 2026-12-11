@@ -39,6 +39,14 @@
     "title": "City Council 2026-10-19: Agenda",
     "url": "https://brevardnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7452,plainText=false)"
   },
+  "02f2739a141b77dc": {
+    "body": "county",
+    "first_seen": "2026-12-11",
+    "kind": "agenda",
+    "meeting_date": "2026-12-14",
+    "title": "Commissioners agenda 12/14/26",
+    "url": "https://www.transylvaniacounty.org/sites/default/files/departments/administration/agendas/2026-12-14%20BOC%20Agenda.pdf"
+  },
   "0335992fa8d2d2e8": {
     "body": "press",
     "first_seen": "2026-09-08",
@@ -742,6 +750,14 @@
     "meeting_date": "2026-12-03",
     "title": "County news and public notices",
     "url": "https://www.transylvaniacounty.org/news"
+  },
+  "930a58f7c5f6e1ed": {
+    "body": "press",
+    "first_seen": "2026-12-11",
+    "kind": "notice",
+    "meeting_date": "2026-12-11",
+    "title": "Council deals with zoning issues",
+    "url": "https://www.transylvaniatimes.com/news/local_news/council-deals-with-zoning-issues/article_2cd8293b-8724-4e53-9468-5ed7914e6a40.html"
   },
   "9783c24a727e2532": {
     "body": "city",

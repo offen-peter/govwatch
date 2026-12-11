@@ -15706,5 +15706,174 @@
       "Joint School Bond Project Committee",
       "Joint School Bond and North Carolina Education Lottery Grant Projects"
     ]
+  },
+  {
+    "_extracted": "2026-12-11",
+    "_source": {
+      "body": "county",
+      "kind": "agenda",
+      "meeting_date": "2026-12-14",
+      "title": "Commissioners agenda 12/14/26",
+      "url": "https://www.transylvaniacounty.org/sites/default/files/departments/administration/agendas/2026-12-14%20BOC%20Agenda.pdf"
+    },
+    "actions_taken": [],
+    "deadlines": [
+      {
+        "date": "2026-12-14",
+        "what": "Regular Board of Commissioners Meeting"
+      }
+    ],
+    "money": [],
+    "pending": [
+      {
+        "date": "2026-12-14",
+        "next_step": "consent agenda vote",
+        "what": "Adoption of Code of Ethics"
+      },
+      {
+        "date": "2026-12-14",
+        "next_step": "consent agenda vote",
+        "what": "Approval of Minutes"
+      },
+      {
+        "date": "2026-12-14",
+        "next_step": "consent agenda vote",
+        "what": "Discovery, Release, & Monthly Settlement Report - November 2026"
+      },
+      {
+        "date": "2026-12-14",
+        "next_step": "consent agenda vote",
+        "what": "Health Department - Region 1 Workforce Development Project Grant Submission"
+      },
+      {
+        "date": "2026-12-14",
+        "next_step": "consent agenda vote",
+        "what": "Purchasing Policy Update"
+      },
+      {
+        "date": "2026-12-14",
+        "next_step": "consent agenda vote",
+        "what": "Helene Administrative Leave"
+      },
+      {
+        "date": "2026-12-14",
+        "next_step": "consent agenda vote",
+        "what": "Notice of Intent to Convey Surplus Personal Property (Retired K-9 Alex)"
+      },
+      {
+        "date": "2026-12-14",
+        "next_step": "discussion and vote",
+        "what": "Midyear Report from Housing Assistance Corporation and Approval of Payment of Second Half of Housing Grant"
+      },
+      {
+        "date": "2026-12-14",
+        "next_step": "discussion and vote",
+        "what": "Permit Fees - Fee schedule Change Due to New Dept. of Labor Requirements"
+      },
+      {
+        "date": "2026-12-14",
+        "next_step": "discussion and vote",
+        "what": "Personnel Policy Update to Align with the State"
+      },
+      {
+        "date": "2026-12-14",
+        "next_step": "discussion and vote",
+        "what": "Proposed Modifications to the Board of Commissioners Regular Meeting Schedule"
+      }
+    ],
+    "public_process": [
+      "Meeting open to public; doors open at 3:30 p.m.",
+      "Public may view meeting online at www.transylvaniacounty.org",
+      "Public Comment period with 15-minute time limit; sign-up required",
+      "Each speaker has three-minute time limit",
+      "Public comment period closes when no more speakers or 15-minute limit reached",
+      "Agenda Modifications section allows for agenda changes",
+      "Second Public Comment period with three-minute speaker limit",
+      "Chair will limit number of speakers on same subject",
+      "No individual permitted to speak repetitively on same subject",
+      "Closed Session scheduled"
+    ],
+    "quotes": [],
+    "schedule_changes": [],
+    "watchlist_hits": [
+      "affordable housing"
+    ]
+  },
+  {
+    "_extracted": "2026-12-11",
+    "_source": {
+      "body": "press",
+      "kind": "notice",
+      "meeting_date": "2026-12-11",
+      "title": "Council deals with zoning issues",
+      "url": "https://www.transylvaniatimes.com/news/local_news/council-deals-with-zoning-issues/article_2cd8293b-8724-4e53-9468-5ed7914e6a40.html"
+    },
+    "actions_taken": [
+      {
+        "amount": "",
+        "vote": "",
+        "what": "Approved change to UDO for home-based business compliance with state legislation",
+        "who": "City Council"
+      },
+      {
+        "amount": "",
+        "vote": "",
+        "what": "Denied rezoning request from Amanda Eubanks at 84 Georgia Hill St. from neighborhood mixed-use to general residential",
+        "who": "City Council"
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Proclaimed Dec. 26 through Jan. 1 as Kwanzaa Week in Brevard",
+        "who": "City Council"
+      }
+    ],
+    "deadlines": [
+      {
+        "date": "held last month",
+        "what": "Public hearing on Jeff Rogers' property request"
+      },
+      {
+        "date": "January",
+        "what": "All-day planning session on Ecusta Trail"
+      }
+    ],
+    "money": [],
+    "pending": [
+      {
+        "date": "",
+        "next_step": "Council vote at next regular meeting",
+        "what": "Jeff Rogers' request for property at 55 Grey Havens Drive in Pisgah Forest"
+      },
+      {
+        "date": "",
+        "next_step": "Referral to city planning board for input",
+        "what": "Proposed policy on property notifications in ETJ"
+      },
+      {
+        "date": "",
+        "next_step": "Committee review",
+        "what": "Finance, Human Resources and Citizen Appointment Committee reconsideration of at-large member recommendation to Ecusta Trail Advisory Board"
+      }
+    ],
+    "public_process": [
+      "Public hearing held on Jeff Rogers' rezoning request",
+      "City received few requests for ETJ property development notification",
+      "Planning board recommended approval of UDO home-based business change"
+    ],
+    "quotes": [
+      {
+        "speaker": "City staff report",
+        "text": "home-based accounting offices, art studios, computer repair, musical instruction"
+      }
+    ],
+    "schedule_changes": [
+      "Dec. 21 council meeting canceled"
+    ],
+    "watchlist_hits": [
+      "rezoning",
+      "conditional use",
+      "public comment"
+    ]
   }
 ]
