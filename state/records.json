@@ -15875,5 +15875,29 @@
       "conditional use",
       "public comment"
     ]
+  },
+  {
+    "_extracted": "2026-12-14",
+    "_source": {
+      "body": "city",
+      "kind": "notice",
+      "meeting_date": "2026-12-16",
+      "title": "City Council Parks, Trails & Recreation Committee 2026-12-16: Notice",
+      "url": "https://brevardnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7503,plainText=false)"
+    },
+    "actions_taken": [],
+    "deadlines": [],
+    "money": [],
+    "pending": [],
+    "public_process": [
+      "Meeting cancellation notice posted to website and bulletin board",
+      "Cancellation forwarded to media and Sunshine List"
+    ],
+    "quotes": [],
+    "schedule_changes": [
+      "Parks, Trails & Recreation Committee regular meeting scheduled for Wednesday, December 16, 2026 at 3:30 PM has been canceled",
+      "Next regular meeting scheduled for Wednesday, January 20, 2027 at 3:30 PM"
+    ],
+    "watchlist_hits": []
   }
 ]
