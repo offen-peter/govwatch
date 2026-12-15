@@ -239,6 +239,14 @@
     "title": "Transylvania County celebrates the harvest season",
     "url": "https://www.transylvaniatimes.com/news/transylvania-county-celebrates-the-harvest-season/article_40fb1f91-cc4b-4bd3-9458-ee31da0d5b0c.html"
   },
+  "1cd19fb48067f34e": {
+    "body": "press",
+    "first_seen": "2026-12-15",
+    "kind": "notice",
+    "meeting_date": "2026-12-15",
+    "title": "Council calls for artistic submissions for new exhibit",
+    "url": "https://www.transylvaniatimes.com/arts/council-calls-for-artistic-submissions-for-new-exhibit/article_5e04c1ae-beb4-44a4-bd30-90db84829ffa.html"
+  },
   "1d3151b9958761c5": {
     "body": "county",
     "first_seen": "2026-09-26",
@@ -327,6 +335,14 @@
     "title": "Commissioners minutes 06/02/26",
     "url": "https://www.transylvaniacounty.org/sites/default/files/departments/administration/minutes/2026-06-02%20Budget%20Workshop.pdf"
   },
+  "2e7598df5ebc6bc4": {
+    "body": "county",
+    "first_seen": "2026-12-15",
+    "kind": "notice",
+    "meeting_date": "2026-12-15",
+    "title": "County news and public notices",
+    "url": "https://www.transylvaniacounty.org/news"
+  },
   "32783e01e665788c": {
     "body": "city",
     "first_seen": "2026-12-01",
@@ -390,6 +406,14 @@
     "meeting_date": "2026-09-08",
     "title": "City Council 2026-09-08: Agenda",
     "url": "https://brevardnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7406,plainText=false)"
+  },
+  "40e8158854c602d5": {
+    "body": "county",
+    "first_seen": "2026-12-15",
+    "kind": "transcript",
+    "meeting_date": "2026-12-14",
+    "title": "Board of Commissioners December 14, 2026 (transcript)",
+    "url": "https://vimeo.com/event/6412179"
   },
   "42fa8bb1766df1ea": {
     "body": "city",
@@ -711,6 +735,14 @@
     "title": "County news and public notices",
     "url": "https://www.transylvaniacounty.org/news"
   },
+  "865c9ad96f2c1668": {
+    "body": "city",
+    "first_seen": "2026-12-15",
+    "kind": "agenda",
+    "meeting_date": "2026-12-17",
+    "title": "City Council Rosenwald Community Advisory Board 2026-12-17: Agenda",
+    "url": "https://brevardnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7509,plainText=false)"
+  },
   "86e109336ea939df": {
     "body": "county",
     "first_seen": "2026-08-17",
@@ -950,6 +982,14 @@
     "meeting_date": "2026-08-21",
     "title": "Council hears objections to housing project",
     "url": "https://www.transylvaniatimes.com/news/council-hears-objections-to-housing-project/article_5e771156-a7cd-4d8a-89af-01241e611424.html"
+  },
+  "be9fe8af91c4069f": {
+    "body": "city",
+    "first_seen": "2026-12-15",
+    "kind": "agenda",
+    "meeting_date": "2026-12-17",
+    "title": "City Council Public Safety (Police & Fire) Committee 2026-12-17: Agenda",
+    "url": "https://brevardnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7508,plainText=false)"
   },
   "beb139dc6503ee2e": {
     "body": "county",

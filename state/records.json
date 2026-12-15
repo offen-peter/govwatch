@@ -15899,5 +15899,580 @@
       "Next regular meeting scheduled for Wednesday, January 20, 2027 at 3:30 PM"
     ],
     "watchlist_hits": []
+  },
+  {
+    "_extracted": "2026-12-15",
+    "_source": {
+      "body": "county",
+      "kind": "notice",
+      "meeting_date": "2026-12-15",
+      "title": "County news and public notices",
+      "url": "https://www.transylvaniacounty.org/news"
+    },
+    "actions_taken": [],
+    "deadlines": [],
+    "money": [],
+    "pending": [],
+    "public_process": [
+      "Calvert Collection Center closed Saturday, December 19; resumes Tuesday, December 22 at 8:00 a.m.",
+      "County offices close early Friday, December 18 for Annual Holiday Luncheon",
+      "Solid Waste Landfill and Convenience Centers affected by December 18 closure",
+      "SWCD Board of Supervisors December 17 meeting cancelled",
+      "Library Board of Trustees November 19 meeting cancelled due to lack of quorum",
+      "Board of Health November 10, 2026 meeting cancelled",
+      "Board of County Commissioners November 9, 2026 meeting cancelled",
+      "Board of County Commissioners October 12, 2026 meeting cancelled",
+      "Board of County Commissioners September 14, 2026 meeting cancelled",
+      "Joint School Bond Project Committee meeting September 29, 2026 at 5:00 p.m.",
+      "Public hearing on courthouse installment financing September 28, 2026",
+      "Public hearing on House and Community Development Act funding September 28, 2026 at 6:00 PM",
+      "Public hearing on telecommunications tower variance requests"
+    ],
+    "quotes": [],
+    "schedule_changes": [
+      "Calvert Collection Center closed December 19; reopens December 22",
+      "County offices close early December 18",
+      "SWCD Board of Supervisors December 17 meeting cancelled",
+      "Library Board of Trustees November 19 meeting cancelled",
+      "Board of Health November 10, 2026 meeting cancelled; next meeting February 9, 2027 at 6:00 p.m.",
+      "Board of County Commissioners November 9, 2026 meeting cancelled; rescheduled for November 23, 2026 at 6:00 p.m.",
+      "Board of County Commissioners October 12, 2026 meeting cancelled; rescheduled for October 26, 2026 at 6:00 p.m.",
+      "Board of County Commissioners September 14, 2026 meeting cancelled; rescheduled for September 28, 2026",
+      "Public Transportation Fixed Route ending early October 5, 2026 at 1:00 p.m.",
+      "Public Health offices closed September 30, 2026 for training"
+    ],
+    "watchlist_hits": [
+      "landfill",
+      "solid waste",
+      "transfer station",
+      "school bond",
+      "Joint School Bond Project Committee",
+      "courthouse",
+      "public comment"
+    ]
+  },
+  {
+    "_extracted": "2026-12-15",
+    "_source": {
+      "body": "city",
+      "kind": "agenda",
+      "meeting_date": "2026-12-17",
+      "title": "City Council Rosenwald Community Advisory Board 2026-12-17: Agenda",
+      "url": "https://brevardnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7509,plainText=false)"
+    },
+    "actions_taken": [],
+    "deadlines": [],
+    "money": [],
+    "pending": [
+      {
+        "date": "",
+        "next_step": "",
+        "what": "Silversteen Park Fundraising for Bathrooms and Picnic Pavilion"
+      }
+    ],
+    "public_process": [
+      "Public Comments section on agenda",
+      "Agenda posted to website and bulletin board 12/14/2026",
+      "Agenda forwarded to media and Sunshine List 12/14/2026"
+    ],
+    "quotes": [],
+    "schedule_changes": [],
+    "watchlist_hits": [
+      "public comment"
+    ]
+  },
+  {
+    "_extracted": "2026-12-15",
+    "_source": {
+      "body": "city",
+      "kind": "agenda",
+      "meeting_date": "2026-12-17",
+      "title": "City Council Public Safety (Police & Fire) Committee 2026-12-17: Agenda",
+      "url": "https://brevardnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7508,plainText=false)"
+    },
+    "actions_taken": [],
+    "deadlines": [
+      {
+        "date": "2026-12-17",
+        "what": "Brevard City Council Public Safety Committee special meeting"
+      },
+      {
+        "date": "2027-01-25",
+        "what": "Next regular meeting"
+      }
+    ],
+    "money": [],
+    "pending": [
+      {
+        "date": "2026-12-17",
+        "next_step": "Discussion at special meeting",
+        "what": "MacArthur Foundation Together in Purpose Grant discussion"
+      }
+    ],
+    "public_process": [
+      "Public notice distributed December 14, 2026",
+      "Agenda posted to website and bulletin board December 14, 2026",
+      "Agenda forwarded to media and Sunshine List December 14, 2026",
+      "Meeting held in compliance with North Carolina Open Meetings Law",
+      "Public Comments session scheduled"
+    ],
+    "quotes": [],
+    "schedule_changes": [],
+    "watchlist_hits": []
+  },
+  {
+    "_extracted": "2026-12-15",
+    "_source": {
+      "body": "press",
+      "kind": "notice",
+      "meeting_date": "2026-12-15",
+      "title": "Council calls for artistic submissions for new exhibit",
+      "url": "https://www.transylvaniatimes.com/arts/council-calls-for-artistic-submissions-for-new-exhibit/article_5e04c1ae-beb4-44a4-bd30-90db84829ffa.html"
+    },
+    "actions_taken": [],
+    "deadlines": [
+      {
+        "date": "2027-01-12",
+        "what": "Artwork submission deadline for Mardi Gras exhibit"
+      }
+    ],
+    "money": [
+      {
+        "amount": "$10",
+        "fund": "",
+        "item": "Art exhibition registration fee per piece"
+      }
+    ],
+    "pending": [],
+    "public_process": [],
+    "quotes": [
+      {
+        "speaker": "Kathy King, Arts Council executive director",
+        "text": "We selected Mardi Gras in the Mountains & Beyond as the theme for our first 2027 exhibit"
+      }
+    ],
+    "schedule_changes": [],
+    "watchlist_hits": []
+  },
+  {
+    "_extracted": "2026-12-15",
+    "_source": {
+      "body": "county",
+      "kind": "transcript",
+      "meeting_date": "2026-12-14",
+      "title": "Board of Commissioners December 14, 2026 (transcript)",
+      "url": "https://vimeo.com/event/6412179"
+    },
+    "actions_taken": [
+      {
+        "amount": null,
+        "vote": "unanimous aye",
+        "what": "Approval of consent agenda including code of ethics, minutes, tax releases, grant submission, purchasing policy update, Helene administrative leave deadline, and K9 Alex conveyance notice",
+        "who": "Board of Commissioners"
+      },
+      {
+        "amount": "$10,000",
+        "vote": "unanimous aye",
+        "what": "Release of second half housing grant payment to Housing Assistance Corporation WNC",
+        "who": "Board of Commissioners"
+      },
+      {
+        "amount": null,
+        "vote": "unanimous aye",
+        "what": "Amendment to fee schedule to meet requirements of Session Law 2026-41, effective January 1, 2027",
+        "who": "Board of Commissioners"
+      },
+      {
+        "amount": null,
+        "vote": "unanimous aye",
+        "what": "Approval of revisions to personnel policy",
+        "who": "Board of Commissioners"
+      },
+      {
+        "amount": null,
+        "vote": "unanimous aye",
+        "what": "Change meeting schedule from two meetings at different times (4:00 PM and 6:00 PM) to both meetings at 6:00 PM",
+        "who": "Board of Commissioners"
+      },
+      {
+        "amount": null,
+        "vote": "unanimous aye",
+        "what": "Committee assignments: Teresa McCall to Board of Health, Joint School Bond Project Committee, Social Services Board, and Via Health Community Commission Advisory Regional Board; Jason Chappell to Land of Sky Regional Council (primary) and Workforce Planning Committee; Owen Carson to Ecusta Trail Advisory Board, Juvenile Crime Prevention Council, and RPO; Brian O'Neil to Land of Sky Regional Council (secondary), Personnel Board, Tourism Development Authority Board, and Social Services Board alternate",
+        "who": "Board of Commissioners"
+      }
+    ],
+    "commitments": [
+      {
+        "by_when": "December 9, 2026 (completed)",
+        "what": "Investigated and responded to December 9th Microsoft cybersecurity vulnerability, taking precautionary measures and working with state and federal partners",
+        "who": "County IT staff"
+      },
+      {
+        "by_when": "end of 2026",
+        "what": "If state does not take action on DHS infrastructure grant funding by end of year, will present plan to rework capital planning to make project work",
+        "who": "Jaime Lauder, County Manager"
+      },
+      {
+        "by_when": "not urgent; when ready to present to Board",
+        "what": "Develop proposal for reconstituting Transylvania Natural Resources Council including mission statement, organizational structure, and goals",
+        "who": "Owen Carson, Commissioner"
+      },
+      {
+        "by_when": "January 2027",
+        "what": "Coordinate with school staff and gather information for joint Board of Commissioners and Board of Education meeting regarding 2 million dollar funding request and education funding discussion",
+        "who": "County staff"
+      },
+      {
+        "by_when": "quarterly, effective January 1, 2027",
+        "what": "File quarterly reports on building inspection and fire marshal fees collected under Session Law 2026-41, tracking inspection types and amounts collected",
+        "who": "County staff"
+      },
+      {
+        "by_when": "ongoing",
+        "what": "Work with compensation study consultant to review and clarify state personnel policy items including minimum pay, bereavement pay, and parental leave",
+        "who": "Jaime Lauder and HR Director"
+      },
+      {
+        "by_when": "not specified",
+        "what": "Prepare and push out 2026 year-end review showing accomplishments throughout year",
+        "who": "County staff"
+      },
+      {
+        "by_when": "ongoing",
+        "what": "Contact congressional delegation to advocate for passage of 2026 Farm Bill with two-year SNAP benefit cost extension",
+        "who": "Board of Commissioners and staff"
+      },
+      {
+        "by_when": "March 2027 and ongoing",
+        "what": "Monitor state clarification on SNAP error rate penalties and provide monthly county-level error rate data starting March 2027",
+        "who": "County staff"
+      },
+      {
+        "by_when": "after December 14, 2026 approval",
+        "what": "File board's regular meeting schedule update per statutory requirements showing both meetings at 6:00 PM",
+        "who": "Trisha Hogan, Clerk to the Board"
+      }
+    ],
+    "deadlines": [
+      {
+        "date": "mid-February 2027",
+        "what": "Rosman Middle School third floor completion target"
+      },
+      {
+        "date": "end of December 2026",
+        "what": "CTE grant project design development drawings due"
+      },
+      {
+        "date": "end of March 2027",
+        "what": "Early demolition and site work package final drawings due"
+      },
+      {
+        "date": "June 30, 2027",
+        "what": "County portion of Pisgah Labs grant funding must be spent and filed"
+      },
+      {
+        "date": "June 2027",
+        "what": "Rosman Elementary work begins"
+      },
+      {
+        "date": "mid-February 2027",
+        "what": "CTE grant CMAR design development pricing review"
+      },
+      {
+        "date": "end of 2026",
+        "what": "State action needed on DHS infrastructure grant remaining funding or manager will present rework plan"
+      },
+      {
+        "date": "October 2027",
+        "what": "SNAP benefit cost extension deadline - without extension, counties must budget for 150 million dollar cost shift"
+      },
+      {
+        "date": "December 31, 2026",
+        "what": "Helene administrative leave deadline extended from December 4 to December 31"
+      },
+      {
+        "date": "December 1, 2026 (effective)",
+        "what": "New state law prohibiting lithium-ion battery disposal in landfills"
+      },
+      {
+        "date": "December 18, 2026",
+        "what": "County offices closed at noon"
+      },
+      {
+        "date": "December 24, 25, 28, 2026 and January 1, 2027",
+        "what": "County offices closed for state holidays"
+      },
+      {
+        "date": "January 11, 2027 at 6:00 PM",
+        "what": "Next Board of Commissioners meeting"
+      }
+    ],
+    "disagreements": [
+      {
+        "issue": "Meeting time change from 4:00 PM and 6:00 PM to both 6:00 PM",
+        "positions": [
+          {
+            "position": "Supported changing both meetings to 6:00 PM to allow working people to attend and increase public participation, though acknowledged some older residents may not attend evening meetings due to darkness",
+            "who": "Jason Chappell"
+          },
+          {
+            "position": "Supported 6:00 PM change, noting it's a good compromise and would increase accessibility for constituents with work obligations",
+            "who": "Owen Carson"
+          },
+          {
+            "position": "Supported 6:00 PM change as parent with conflicting extracurricular activities, though acknowledged some people may not come due to darkness",
+            "who": "Jake Dalton"
+          },
+          {
+            "position": "Supported change, noting based on attendance there's no problem with changing to 6:00 PM",
+            "who": "Larry Chapman"
+          },
+          {
+            "position": "Suggested starting department head update meetings earlier due to their length, though still supporting 6:00 PM for regular meetings",
+            "who": "Jake Dalton"
+          }
+        ]
+      }
+    ],
+    "money": [
+      {
+        "amount": "$10,000",
+        "fund": "FY 2027 Nonprofit Grants Program",
+        "item": "Housing Assistance Corporation WNC nonprofit grant - second payment release"
+      },
+      {
+        "amount": "$699.75",
+        "fund": "Tax administration",
+        "item": "Tax dollars released in monthly discovery settlement report (November 26, 2026)"
+      },
+      {
+        "amount": "$444.66",
+        "fund": "Tax administration",
+        "item": "Tax refunds (November 26, 2026)"
+      },
+      {
+        "amount": "$800,000",
+        "fund": "MacArthur Foundation grant",
+        "item": "Health Department Region 1 Workforce Development Project grant application"
+      },
+      {
+        "amount": "$220,000,000",
+        "fund": "Various including $120 million in grant funding",
+        "item": "Capital projects and development underway or upcoming"
+      },
+      {
+        "amount": "not specified",
+        "fund": "Emergency watershed protection",
+        "item": "Emergency watershed protection funding confirmed for four stream bank restoration projects"
+      },
+      {
+        "amount": "$2,000,000+",
+        "fund": "STRAP funds",
+        "item": "STRAP funds for blockage removal"
+      },
+      {
+        "amount": "$2,000,000",
+        "fund": "School operations",
+        "item": "School budget funding shortfall identified"
+      },
+      {
+        "amount": "$10,000",
+        "fund": "FY 2027 Nonprofit Grants Program",
+        "item": "Housing Assistance Corporation WNC nonprofit grant - first payment (already expended)"
+      },
+      {
+        "amount": "$50,000",
+        "fund": "United Way state level disaster recovery",
+        "item": "Private funding for disaster recovery in region since hurricane"
+      }
+    ],
+    "pending": [
+      {
+        "date": "week of December 14, 2026",
+        "next_step": "Issue notice to proceed",
+        "what": "GMP3 (General Conditions Matter Phase 3) review for Brevard Area Schools scope including Pisgah Forest Elementary, Brevard Elementary, and Brevard Middle School; notice to proceed pending full review"
+      },
+      {
+        "date": "early 2027",
+        "next_step": "Pull permits in early 2027",
+        "what": "Rosman Elementary permits and procurement"
+      },
+      {
+        "date": "mid-February 2027",
+        "next_step": "Complete third floor by mid-February",
+        "what": "Rosman Middle School third floor completion and move to second floor"
+      },
+      {
+        "date": "end of December 2026",
+        "next_step": "Expect design development drawings",
+        "what": "CTE grant project design development drawings"
+      },
+      {
+        "date": "mid-February 2027",
+        "next_step": "Pricing review meeting",
+        "what": "CTE grant project CMAR design development pricing review"
+      },
+      {
+        "date": "end of March 2027",
+        "next_step": "Issue final drawings",
+        "what": "Early demolition and site work package final drawings"
+      },
+      {
+        "date": "pending steel delivery",
+        "next_step": "Coordinate steel arrival and construction mobilization",
+        "what": "Courthouse construction contract steel procurement and 32-month construction window"
+      },
+      {
+        "date": "ongoing",
+        "next_step": "Continue DEQ review process",
+        "what": "Landfill expansion DEQ permitting review"
+      },
+      {
+        "date": "ongoing",
+        "next_step": "Continue through approval process",
+        "what": "Watershed study for landfill already submitted and approved by DEQ at current stage"
+      },
+      {
+        "date": "end of 2026",
+        "next_step": "Complete project",
+        "what": "Boys and Girls Club Gallimore sewer project final payment"
+      },
+      {
+        "date": "spring 2027",
+        "next_step": "Design underway, go to bid in spring, start before June",
+        "what": "Pisgah Labs water and sewer extension design and bidding"
+      },
+      {
+        "date": "June 30, 2027",
+        "next_step": "Spend and file grant funds",
+        "what": "County portion of Pisgah Labs grant funding must be spent and filed"
+      },
+      {
+        "date": "ongoing",
+        "next_step": "Complete funding paperwork and project execution",
+        "what": "Stream bank restoration with emergency watershed protection funding confirmed for four projects plus over 2 million dollars in STRAP funds for blockage removal"
+      },
+      {
+        "date": "end of 2026",
+        "next_step": "Manager to present plan to rework capital planning if state does not act by end of year",
+        "what": "DHS infrastructure grant work missing remainder of project funding"
+      },
+      {
+        "date": "January 2027",
+        "next_step": "Hold joint meeting",
+        "what": "Joint Board of Commissioners and Board of Education meeting regarding 2 million dollar funding request for current year and education funding discussion"
+      },
+      {
+        "date": "not urgent; when ready",
+        "next_step": "Present proposal to Board of Commissioners",
+        "what": "Owen Carson to develop proposal for reconstituting Transylvania Natural Resources Council including mission statement, organizational structure, and goals"
+      },
+      {
+        "date": "ongoing",
+        "next_step": "Consult with School of Government and include in compensation study",
+        "what": "County staff to gather clarification from School of Government and state legislature on state personnel policy implementation items including minimum pay, bereavement pay, and parental leave"
+      }
+    ],
+    "public_comment": [
+      {
+        "response": "Chair Chapman thanked Mr. Powell for his comments.",
+        "speaker": "Doug Powell",
+        "summary": "Discussed Bill of Rights Day on December 15th and the importance of the first ten amendments to the Constitution, including freedoms of religion, speech, press, assembly, petition, and protection from government overreach. Referenced the Fifth, Sixth, Seventh, Eighth, Ninth, Tenth, and Second amendments.",
+        "topic": "Bill of Rights"
+      },
+      {
+        "response": "Chair Chapman thanked Mr. Veal for bringing the issue to the board's attention and acknowledged receipt of emails.",
+        "speaker": "James Veal",
+        "summary": "Resident at 187 Pinnacle Road reported that property deeded in 1892 and multiple other properties are being blocked from access by Bracken Preserve Trail infrastructure including boulders, fences, picnic tables, and trail signs placed in the roadbed. Property owners pay taxes assuming access. Requested county help to restore access to maintain tax base and ensure city operates within ETJ boundaries.",
+        "topic": "Property access blocked by trail infrastructure"
+      }
+    ],
+    "public_process": [
+      "Board noted it is one of few NC counties offering two public comment periods per meeting - one at beginning and one after business section",
+      "Public comment period guidelines: sign-up required, three minutes per speaker, comments must be directed to board not public, speakers should not discuss candidate matters, 15-minute limit unless more speakers wait",
+      "Second public comment period held after business portion of meeting; no speakers signed up for second period",
+      "Board canceled second meeting in December and will resume regular schedule in January 2027",
+      "Meeting schedule change to 6:00 PM for both meetings effective 2027 to increase accessibility for working citizens and public participation",
+      "Board directed clerk to adhere to statutory requirements for filing, posting, and publishing board's regular meeting schedule",
+      "Commissioner agenda items and questions addressed before meeting to ensure transparency and smooth meeting conduct",
+      "Department head reports available to public via internet transmission of meeting recordings"
+    ],
+    "quotes": [
+      {
+        "speaker": "James Veal",
+        "start": "00:12:33",
+        "text": "I've been working on this for three years. I'm finally doing it. I'm asking for your help to restore access."
+      },
+      {
+        "speaker": "Jason Chappell",
+        "start": "01:27:40",
+        "text": "I think 6:00 PM is a happy medium and allows accessibility for constituents."
+      },
+      {
+        "speaker": "David Whitmire",
+        "start": "00:30:28",
+        "text": "I've always just wanted to be a canoeist and a bow hunter, and it's amazing."
+      }
+    ],
+    "roll_call": [
+      "Larry Chapman, Chair",
+      "Teresa McCall, Commissioner",
+      "Jason Chappell, Commissioner",
+      "Jake Dalton, Commissioner",
+      "Chase McKelvey, Commissioner",
+      "Brian O'Neil, Commissioner",
+      "Owen Carson, Commissioner"
+    ],
+    "schedule_changes": [
+      "Board canceled its second meeting in December 2026",
+      "Changed regular board meeting time from two meetings at different times (second Monday 4:00 PM, fourth Monday 6:00 PM) to both meetings at 6:00 PM effective 2027",
+      "Next Board of Commissioners meeting scheduled for Monday, January 11th, 2027, at 6:00 p.m."
+    ],
+    "unanswered": [
+      "Specific answer to James Veal's request for county help to restore property access blocked by trail infrastructure - board acknowledged issue but no immediate response or action stated",
+      "Whether the state will provide compensation to counties for administrative burden of collecting and reporting on new fire marshal and building inspection fees under Session Law 2026-41 - confirmed as 'No' by manager",
+      "Clarification on whether county had recently reviewed permit fees to ensure they remain comparable to surrounding counties - answered that fees have been compared annually but specific recent review results not detailed",
+      "Specific methodology for how the new state fee formula requirement will impact county's ability to keep residential fees lower than commercial fees - manager stated this is under development and will require internal cost analysis",
+      "Whether the state will provide county-level SNAP error rates to allow counties to understand penalty risk - manager stated rates promised to start in March but not yet received",
+      "How the two-year delay in SNAP benefit cost extension will specifically impact Transylvania County's budget if Farm Bill not passed - noted as potential $150 million shift to counties but specific county impact not calculated",
+      "Specific details on how the state will penalize counties with higher SNAP error rates and what constitutes 'higher' - manager noted concern about small sample sizes but no clear penalty structure explained",
+      "Whether the 12-month probationary period change will negatively impact recruitment and retention - manager stated concern is possible but historically 12-month is becoming standard for state personnel"
+    ],
+    "watchlist_hits": [
+      "landfill - landfill expansion currently being reviewed by DEQ for permitting",
+      "solid waste - solid waste convenience centers available for lithium-ion battery recycling per new state law",
+      "leachate - no specific mention",
+      "DEQ - landfill expansion under DEQ review, watershed study submitted and approved by DEQ, lithium-ion battery regulations from DEQ",
+      "Department of Environmental Quality - same as DEQ references",
+      "transfer station - no mention",
+      "parcel fee - no mention",
+      "availability fee - no mention",
+      "social services - Social Services Board committee assignment discussed; Housing Assistance Corporation serves low-income households",
+      "DSS - manager referenced window at DSS as referral source for housing assistance",
+      "staffing contract - no mention beyond staffing discussions",
+      "school bond - Joint School Bond Project Committee discussed; GMP2 and GMP3 bond project work underway at multiple schools",
+      "Joint School Bond Project Committee - Teresa McCall appointed as committee member for 2027",
+      "vestibule - no mention",
+      "capital improvement plan - extensive capital projects review in manager's report totaling $220 million",
+      "courthouse - signed construction contract for courthouse with 32-month construction window driven by steel procurement",
+      "tax rate - no mention",
+      "revenue neutral - no mention",
+      "fund balance - no mention",
+      "SNAP - SNAP benefit cost extension deadline discussed; potential $150 million cost shift to counties; state penalizing counties with higher error rates",
+      "teacher supplement - no mention of teacher supplement specifically",
+      "average daily membership - no mention",
+      "public comment - two public comment periods held per meeting; first with sign-up required, second open",
+      "decorum - public comment guidelines included direction that comments be directed to board not public",
+      "closed session - no mention",
+      "open meetings - manager discussed cybersecurity and open records; Board meeting recordings transmitted to citizens via internet",
+      "public records - cybersecurity incident found no evidence of data access; transparency emphasized in communications",
+      "agenda modification - chair asked for agenda modifications at start of meeting; none presented",
+      "stormwater - no mention",
+      "steep slope - no mention",
+      "homelessness - no mention",
+      "affordable housing - housing projects discussed including HACC and Habitat construction projects; 10-year affordable housing strategy goal to preserve naturally occurring affordable housing",
+      "rezoning - no mention",
+      "conditional use - no mention"
+    ]
   }
 ]
