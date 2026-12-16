@@ -16474,5 +16474,317 @@
       "rezoning - no mention",
       "conditional use - no mention"
     ]
+  },
+  {
+    "_extracted": "2026-12-16",
+    "_source": {
+      "body": "county",
+      "kind": "minutes",
+      "meeting_date": "2026-11-23",
+      "title": "Commissioners minutes 11/23/26",
+      "url": "https://www.transylvaniacounty.org/sites/default/files/departments/administration/minutes/2026-11-23%20reg%20mtg%20_%20PH.pdf"
+    },
+    "actions_taken": [
+      {
+        "amount": "$70,000,000 aggregate ceiling; $15,000,000 allocated to Cedar Mountain House",
+        "vote": "unanimous",
+        "what": "Resolution approving issuance of bonds by Public Finance Authority for Coastal Affordable Senior Housing Foundation Holdco I LLC (Cedar Mountain House acquisition)",
+        "who": "Board of Commissioners"
+      },
+      {
+        "amount": "$11.98 monthly increase for copier; $2,400 grant request authorization",
+        "vote": "unanimous",
+        "what": "Approval of Consent Agenda including minutes, Discovery/Release report, Wreaths Across America proclamation, Records Retention schedule, Vaya Health fiscal reports, Delta Dental Foundation grant application, Transit Study contract extension, secondary Duraline copier contract",
+        "who": "Board of Commissioners"
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Approval to close DSS offices December 8 for professional development",
+        "who": "Board of Commissioners"
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Authorization for two employees (Finance and Administration) to attend TylerConnect 2027 in San Antonio, TX",
+        "who": "Board of Commissioners"
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Recognition resolutions for outgoing Commissioners Jake Dalton and Chase McKelvey",
+        "who": "Board of Commissioners"
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Reappointment of Beth Privette and Sandra McNeill to Board of Health",
+        "who": "Board of Commissioners"
+      },
+      {
+        "amount": "$44,900,000 total budget; $34,900,000 construction bid; Alternate 3 $100,000",
+        "vote": "unanimous",
+        "what": "Courthouse budget modification and contract award to Blaine Construction; acceptance of Bid Alternate 3 contingent on building requirement",
+        "who": "Board of Commissioners"
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Approval to transition COSSUP grant peer support services work to NC Alliance of Public Health Agencies",
+        "who": "Board of Commissioners"
+      }
+    ],
+    "deadlines": [
+      {
+        "date": "2026-12-07",
+        "what": "Oath of office ceremony and Board organizational meeting (newly elected and reelected officials)"
+      },
+      {
+        "date": "2026-12-14",
+        "what": "Next regular Board meeting (second December meeting cancelled)"
+      },
+      {
+        "date": "2026-12-05",
+        "what": "NCDOT active transportation survey deadline for residents' stories and photos"
+      },
+      {
+        "date": "2026-12-22",
+        "what": "BHS CTE grant design development package expected"
+      },
+      {
+        "date": "2026-12 (mid-to-late)",
+        "what": "Fuel storage tank bids expected (Rosman-area remaining three tanks)"
+      },
+      {
+        "date": "2026-12-07 (week of)",
+        "what": "Owner deliverables expected for Pisgah Forest, Brevard Elementary, Brevard Middle"
+      },
+      {
+        "date": "2027-02-15",
+        "what": "BHS CTE CMAR pricing due"
+      },
+      {
+        "date": "2028-01 (early 2028)",
+        "what": "COSSUP grant peer support services end"
+      },
+      {
+        "date": "2027-07-01",
+        "what": "SNAP benefit cost-share provisions effective date per Senate Bill 177"
+      },
+      {
+        "date": "2027-10-01 (on or after)",
+        "what": "SNAP cost-share withholding from county sales tax distributions begins"
+      },
+      {
+        "date": "2027-01-15",
+        "what": "NCACC Executive Director Kevin Leonard's last day"
+      },
+      {
+        "date": "2027-02",
+        "what": "Project Manager to present school capital projects to Board"
+      },
+      {
+        "date": "2026-12-31",
+        "what": "Board of Health member terms expire"
+      },
+      {
+        "date": "2026-12-19",
+        "what": "National Wreaths Across America Day and wreath-laying ceremony"
+      }
+    ],
+    "money": [
+      {
+        "amount": "$70,000,000",
+        "fund": "Tax-exempt bonds issued by Public Finance Authority; $15,000,000 allocated to Cedar Mountain House",
+        "item": "Retirement Facilities Revenue Bonds for Cedar Mountain House acquisition and portfolio financing"
+      },
+      {
+        "amount": "$12,000",
+        "fund": "Annual county tax rolls impact",
+        "item": "Property tax revenue loss from Cedar Mountain House conversion to nonprofit"
+      },
+      {
+        "amount": "$16,319.58 releases; $7,556.17 refunds",
+        "fund": "Discovery, Release & Monthly Settlement Report",
+        "item": "Tax Administrator releases and refunds (October 2026)"
+      },
+      {
+        "amount": "$2,400",
+        "fund": "Public Health Department Healthy Smiles Dental Project",
+        "item": "Delta Dental Foundation Grant"
+      },
+      {
+        "amount": "$11.98",
+        "fund": "Monthly operational increase",
+        "item": "Secondary Duraline copier lease increase"
+      },
+      {
+        "amount": "$44,900,000",
+        "fund": "Bond proceeds and previously assigned fund balance; includes $35,000,000 cost of work, $2,900,000 professional services, $7,000,000 owner items and soft costs",
+        "item": "Courthouse construction project total budget"
+      },
+      {
+        "amount": "$34,900,000",
+        "fund": "Construction contract",
+        "item": "Blaine Construction courthouse bid (revised base)"
+      },
+      {
+        "amount": "$1,200,000",
+        "fund": "Base bid; plus $61,600 in permitting fees",
+        "item": "Courthouse UDO compliance costs (architect estimate)"
+      },
+      {
+        "amount": "$100,000",
+        "fund": "Contingent on building requirement and County Attorney contract approval",
+        "item": "Courthouse Bid Alternate 3 (firefighter radio amplifier system)"
+      },
+      {
+        "amount": "$5,670,472",
+        "fund": "Fiscal Monitoring Report",
+        "item": "Vaya Health Q3 2026 net gain from operations"
+      },
+      {
+        "amount": "$3,025,407",
+        "fund": "Fiscal Monitoring Report",
+        "item": "Vaya Health Q4 2026 net loss from operations (preliminary)"
+      },
+      {
+        "amount": "$100,667,626",
+        "fund": "Restricted for statute, prepaids, investments in fixed assets",
+        "item": "Vaya Health Q3 2026 fund balance restricted"
+      },
+      {
+        "amount": "$122,928,542",
+        "fund": "Restricted for statute, prepaids, investments in fixed assets",
+        "item": "Vaya Health Q4 2026 fund balance restricted (preliminary)"
+      },
+      {
+        "amount": "$300,000",
+        "fund": "Compensation for 89,000+ acres of federal public land",
+        "item": "Transylvania County PILT (Payments in Lieu of Taxes) annual receipt"
+      }
+    ],
+    "pending": [
+      {
+        "date": "",
+        "next_step": "Design and construction under contract with Blaine Construction",
+        "what": "Courthouse construction project - steel procurement delays could affect timeline"
+      },
+      {
+        "date": "2027-02-15",
+        "next_step": "Design and construction timeline coordination",
+        "what": "Briefed: BHS CTE grant project design development package expected December 22; CMAR pricing due February 15, 2027; early release site and demolition by end of March 2027"
+      },
+      {
+        "date": "",
+        "next_step": "Continued recruitment",
+        "what": "Board of Health vacancies - physician and veterinarian seats"
+      },
+      {
+        "date": "",
+        "next_step": "NCDEQ approval pending; stormwater issues being addressed with NCDEQ",
+        "what": "Landfill Cell Expansion - awaiting final clearance from NCDEQ to begin operating new cell"
+      },
+      {
+        "date": "",
+        "next_step": "NCDEQ review",
+        "what": "Watershed Study draft under NCDEQ review"
+      },
+      {
+        "date": "",
+        "next_step": "Awaiting resolution",
+        "what": "$10 million state funding resolution for Azalea Road project, BHS pump station remainder, and Calvert water/sewer projects"
+      }
+    ],
+    "public_process": [
+      "Public hearing held on retirement facilities revenue bonds for Cedar Mountain House; federal tax law required public hearing and Board approval before tax-exempt bonds could be issued; 7-day notice requirement met; Chair McCall opened hearing at 6:09 p.m. and reviewed rules; Chair McCall closed hearing at 6:17 p.m.",
+      "Commissioner-elect Bryan O'Neill and Commissioner-elect Owen Carson asked questions during public hearing regarding affordability commitments, current residents and employees impact, bond proceeds allocation, resident protections, and County obligations",
+      "Public comment made by Doug Powell thanking armed forces and Board for service, encouraging study of Constitution, and offering reflections on faith, morality, law, education and liberty",
+      "No agenda modifications reported",
+      "Agenda approved as submitted",
+      "Approximately 30 people attended meeting",
+      "County Attorney Julie Hooten attending remotely",
+      "Board to track UDO (Unified Development Ordinance) costs for courthouse project per Commissioner Chappell's request",
+      "Articles of Freedom display placement designated to left of courthouse entrance per Vice Chair Chapman's explanation",
+      "DSS office closure on December 8 for professional development; staff will post and publish public notice and ensure staff on call for emergencies",
+      "Manager's report notes orientation being drafted for new Board members",
+      "Approval of records retention and disposition schedules for Register of Deeds through collaboration with NC Department of Natural and Cultural Resources"
+    ],
+    "quotes": [
+      {
+        "speaker": "Commissioner McKelvey",
+        "text": "Learning curve like drinking from a fire hose; gave more first year than own business."
+      },
+      {
+        "speaker": "Commissioner Dalton",
+        "text": "Received budget materials days before vote; lean heavily on staff; most miss representing constituents."
+      },
+      {
+        "speaker": "Vice Chair Chapman",
+        "text": "Counties lack veterans service officers; expect state and federal legislative emphasis on veterans' services."
+      }
+    ],
+    "schedule_changes": [
+      "Board cancelled its second meeting in December (next regular meeting scheduled for December 14 at 4:00 PM instead)",
+      "December 7, 2026: Oath of office ceremony and organizational meeting scheduled for morning"
+    ],
+    "watchlist_hits": [
+      "affordable housing - Cedar Mountain House conversion to nonprofit senior living community",
+      "public comment - Doug Powell remarks on armed forces, Constitution, faith and morality",
+      "decorum - Chair McCall reviewed rules when opening public hearing",
+      "open meetings - Public hearing held on retirement facilities revenue bonds requiring Board approval",
+      "public records - Approval of updated records retention and disposition schedule for Register of Deeds",
+      "agenda modification - No agenda modifications reported",
+      "social services - DSS office closure approved for professional development; request presented by Department of Social Services",
+      "DSS - Department of Social Services professional development request; DSS employees recognized for service (5-40 years)",
+      "stormwater - Courthouse project stormwater pond modifications; Landfill Cell Expansion stormwater issues being addressed with NCDEQ",
+      "DEQ - Multiple references: landfill cell expansion awaiting NCDEQ clearance; stormwater issues with NCDEQ; watershed study under NCDEQ review; fuel storage tank documentation submitted to NCDEQ",
+      "Department of Environmental Quality - Fuel storage tank closure documentation submitted to NCDEQ; stormwater issues and landfill cell expansion clearance pending",
+      "school bond - Multiple school capital projects under Joint School Bond Project Committee coordination; ongoing implementation of voter-approved school bond program",
+      "Joint School Bond Project Committee - Project Manager provides monthly updates; Scope 1 remaining funds to be presented for reallocation within bond scope",
+      "courthouse - Extensive discussion of new 67,000-square-foot courthouse construction; $44.9 million budget approved; contract awarded to Blaine Construction; steel procurement delays could affect timeline",
+      "capital improvement plan - Monthly capital updates on school and countywide projects; overall projects progressing well"
+    ]
+  },
+  {
+    "_extracted": "2026-12-16",
+    "_source": {
+      "body": "county",
+      "kind": "notice",
+      "meeting_date": "2026-12-16",
+      "title": "County news and public notices",
+      "url": "https://www.transylvaniacounty.org/news"
+    },
+    "actions_taken": [],
+    "deadlines": [],
+    "money": [],
+    "pending": [],
+    "public_process": [
+      "Notice to Public: Intent to Convey Retired K-9 per N.C. General Statute \u00a7 17F-21",
+      "Joint School Bond Project Committee Meeting scheduled September 29, 2026 at 5:00 p.m.",
+      "Public Hearing on installment financing for new courthouse scheduled September 28, 2026",
+      "Public Hearing on FUnding Under House and Community Development Act scheduled September 28, 2026 at 6:00 PM",
+      "Public Hearing on Telecommunications Tower Ordinance variance requests"
+    ],
+    "quotes": [],
+    "schedule_changes": [
+      "Public Transportation Fixed Route service ends at 1pm on December 15 and 16, 2026",
+      "Calvert Collection Center closed Saturday, December 19; resumes Tuesday, December 22 at 8:00 a.m.",
+      "County offices and public buildings close early Friday, December 18 for Annual Holiday Luncheon",
+      "Transylvania SWCD Board December 17th meeting cancelled",
+      "Library Board of Trustees meeting cancelled November 19, 2026 due to lack of quorum",
+      "Board of Health meeting cancelled November 10, 2026",
+      "Board of County Commissioners meeting cancelled November 9, 2026",
+      "Board of County Commissioners meeting cancelled October 12, 2026",
+      "Public Transportation Fixed Route ends at 1pm Monday, October 5, 2026"
+    ],
+    "watchlist_hits": [
+      "landfill",
+      "solid waste",
+      "school bond",
+      "Joint School Bond Project Committee",
+      "courthouse",
+      "affordable housing"
+    ]
   }
 ]

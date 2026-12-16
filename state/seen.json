@@ -1047,6 +1047,14 @@
     "title": "City Council Public Works & Utilities Committee 2026-08-05: Agenda",
     "url": "https://brevardnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7364,plainText=false)"
   },
+  "ce1e283a1cd7f3f1": {
+    "body": "county",
+    "first_seen": "2026-12-16",
+    "kind": "minutes",
+    "meeting_date": "2026-11-23",
+    "title": "Commissioners minutes 11/23/26",
+    "url": "https://www.transylvaniacounty.org/sites/default/files/departments/administration/minutes/2026-11-23%20reg%20mtg%20_%20PH.pdf"
+  },
   "ceaa6f4dbdb7ee94": {
     "body": "city",
     "first_seen": "2026-09-25",
@@ -1078,6 +1086,14 @@
     "meeting_date": "2026-11-12",
     "title": "**CANCELLED** City Council Downtown Master Plan Committee 2026-11-12: Notice",
     "url": "https://brevardnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7482,plainText=false)"
+  },
+  "d83f33b959bd07fc": {
+    "body": "county",
+    "first_seen": "2026-12-16",
+    "kind": "notice",
+    "meeting_date": "2026-12-16",
+    "title": "County news and public notices",
+    "url": "https://www.transylvaniacounty.org/news"
   },
   "d885adf1791a446f": {
     "body": "county",
