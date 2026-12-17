@@ -16786,5 +16786,46 @@
       "courthouse",
       "affordable housing"
     ]
+  },
+  {
+    "_extracted": "2026-12-17",
+    "_source": {
+      "body": "county",
+      "kind": "notice",
+      "meeting_date": "2026-12-17",
+      "title": "County news and public notices",
+      "url": "https://www.transylvaniacounty.org/news"
+    },
+    "actions_taken": [],
+    "deadlines": [],
+    "money": [],
+    "pending": [],
+    "public_process": [
+      "Board of Commissioners meeting scheduled for Tuesday, December 29, 2026 has been cancelled",
+      "Joint School Bond Project Committee meeting noticed for Tuesday, September 29, 2026 at 5:00 p.m.",
+      "Public hearing on installment financing for new courthouse at September 28, 2026 meeting",
+      "Public hearing on FUnding Under the House and Community Development Act of 1974 on September 28, 2026 at 6:00 PM",
+      "Notice that a quorum of Board of Commissioners may or may not attend event on Tuesday, September 29, 2026"
+    ],
+    "quotes": [],
+    "schedule_changes": [
+      "Transylvania County Board of Commissioners regular meeting scheduled for Tuesday, December 29, 2026 cancelled",
+      "Transylvania SWCD Board of Supervisors regularly scheduled December 17th meeting cancelled",
+      "Library Board of Trustees meeting scheduled for November 19, 2026 cancelled due to lack of quorum",
+      "Board of Health regular meeting on November 10, 2026 cancelled; next meeting scheduled for Tuesday, February 9, 2027 at 6:00 p.m.",
+      "Board of County Commissioners regular meeting on November 9, 2026 cancelled; next meeting scheduled for Monday, November 23, 2026 at 6:00 p.m.",
+      "Board of County Commissioners October 12, 2026 regular meeting cancelled; next meeting scheduled for Monday, October 26, 2026 at 6:00 p.m.",
+      "Public Transportation Fixed Route service will end at 1pm on Tuesday, December 15 and Wednesday, December 16, 2026",
+      "County offices and public buildings will close early on Friday, December 18 for Annual Holiday Luncheon",
+      "Calvert Collection Center closed to public on Saturday, December 19; normal hours resume Tuesday, December 22 at 8:00 a.m.",
+      "Public Transportation Fixed Route service will end at 1pm on Monday, October 5, 2026",
+      "Department of Public Health offices will be closed on Wednesday, September 30, 2026 for training"
+    ],
+    "watchlist_hits": [
+      "Joint School Bond Project Committee",
+      "courthouse",
+      "landfill",
+      "solid waste"
+    ]
   }
 ]
