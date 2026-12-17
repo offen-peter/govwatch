@@ -943,6 +943,14 @@
     "title": "City Council Finance, Human Resources & Citizen Appointment Committee 2026-10-26: Agenda",
     "url": "https://brevardnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7456,plainText=false)"
   },
+  "b5ef4031081895b7": {
+    "body": "city",
+    "first_seen": "2026-12-17",
+    "kind": "agenda",
+    "meeting_date": "2026-12-17",
+    "title": "City Council Rosenwald Community Advisory Board 2026-12-17: Agenda",
+    "url": "https://brevardnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7511,plainText=false)"
+  },
   "b9da2b2a7ad2dfcf": {
     "body": "press",
     "first_seen": "2026-08-18",

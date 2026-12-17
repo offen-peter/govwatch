@@ -16827,5 +16827,26 @@
       "landfill",
       "solid waste"
     ]
+  },
+  {
+    "_extracted": "2026-12-17",
+    "_source": {
+      "body": "city",
+      "kind": "agenda",
+      "meeting_date": "2026-12-17",
+      "title": "City Council Rosenwald Community Advisory Board 2026-12-17: Agenda",
+      "url": "https://brevardnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7511,plainText=false)"
+    },
+    "actions_taken": [],
+    "deadlines": [],
+    "money": [],
+    "pending": [],
+    "public_process": [],
+    "quotes": [],
+    "schedule_changes": [
+      "Rosenwald Community Advisory Board regular meeting canceled 12/17/2026 at 6PM due to inclement weather",
+      "Rescheduled to Monday, December 21, 2026 at 6PM at Mary C. Jenkins Community and Cultural Center"
+    ],
+    "watchlist_hits": []
   }
 ]
