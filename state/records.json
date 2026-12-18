@@ -16848,5 +16848,168 @@
       "Rescheduled to Monday, December 21, 2026 at 6PM at Mary C. Jenkins Community and Cultural Center"
     ],
     "watchlist_hits": []
+  },
+  {
+    "_extracted": "2026-12-18",
+    "_source": {
+      "body": "county",
+      "kind": "notice",
+      "meeting_date": "2026-12-18",
+      "title": "County news and public notices",
+      "url": "https://www.transylvaniacounty.org/news"
+    },
+    "actions_taken": [],
+    "deadlines": [],
+    "money": [],
+    "pending": [],
+    "public_process": [
+      "Planning Board meeting cancelled for December 17, 2026",
+      "Board of Commissioners regular meeting cancelled for December 29, 2026",
+      "County offices and public buildings close early December 18 for employee holiday luncheon",
+      "Solid Waste Landfill and Convenience Centers affected by early closure December 18",
+      "Calvert Collection Center closed Saturday December 19",
+      "Public Transportation Fixed Route ending early December 15-16, service ends at 1pm",
+      "SWCD Board regularly scheduled December 17 meeting cancelled; special called meeting December 8 at 5:00pm",
+      "Library Board of Trustees meeting cancelled November 19 due to lack of quorum",
+      "Board of Health meeting cancelled November 10, 2026",
+      "Board of Commissioners meeting cancelled November 9, 2026",
+      "Board of Commissioners meeting cancelled October 12, 2026",
+      "Possible quorum notice for September 29, 2026 event 11:00 AM-11:30 AM at Blue Ridge area"
+    ],
+    "quotes": [],
+    "schedule_changes": [
+      "Planning Board meeting cancelled December 17, 2026; resumes regular schedule in January",
+      "Board of Commissioners regular meeting cancelled December 29, 2026; next regular meeting on Monday following",
+      "County offices and public buildings close early Friday December 18 for Annual Holiday Luncheon",
+      "Solid Waste Landfill and Convenience Centers closed early Friday December 18",
+      "Public Transportation Fixed Route ending at 1pm Tuesday December 15 and Wednesday December 16, 2026",
+      "Calvert Collection Center closed Saturday December 19; resumes Tuesday December 22 at 8:00 a.m.",
+      "SWCD Board December 17 meeting cancelled; special called meeting December 8 at 5:00pm at 106 E. Morgan St.",
+      "Library Board of Trustees meeting cancelled November 19 due to lack of quorum",
+      "Board of Health meeting cancelled November 10, 2026; next regular meeting February 9, 2027 at 6:00 p.m.",
+      "Board of Commissioners meeting cancelled November 9, 2026; next regular meeting November 23, 2026 at 6:00 p.m.",
+      "Board of Commissioners meeting cancelled October 12, 2026; next regular meeting October 26, 2026 at 6:00 p.m.",
+      "Public Transportation Fixed Route ending at 1pm Monday October 5, 2026"
+    ],
+    "watchlist_hits": [
+      "landfill",
+      "solid waste",
+      "transfer station",
+      "school bond",
+      "Joint School Bond Project Committee",
+      "courthouse",
+      "affordable housing"
+    ]
+  },
+  {
+    "_extracted": "2026-12-18",
+    "_source": {
+      "body": "press",
+      "kind": "notice",
+      "meeting_date": "2026-12-18",
+      "title": "School board recognizes athletic achievements",
+      "url": "https://www.transylvaniatimes.com/education/school-board-recognizes-athletic-achievements/article_6a48edd9-d8fa-4f3d-bfc1-f4aebbeacd26.html"
+    },
+    "actions_taken": [],
+    "deadlines": [
+      {
+        "date": "",
+        "what": "School improvement plan public meetings"
+      },
+      {
+        "date": "2026-01-19",
+        "what": "Board meeting"
+      }
+    ],
+    "money": [],
+    "pending": [
+      {
+        "date": "2026-01-19",
+        "next_step": "Board presentation",
+        "what": "School improvement plans (SIP) for nine schools"
+      }
+    ],
+    "public_process": [
+      "Public meetings about school improvement plans will be promoted in school newsletters, school messenger phone calls, school websites and activities calendars"
+    ],
+    "quotes": [],
+    "schedule_changes": [],
+    "watchlist_hits": []
+  },
+  {
+    "_extracted": "2026-12-18",
+    "_source": {
+      "body": "press",
+      "kind": "notice",
+      "meeting_date": "2026-12-18",
+      "title": "Commissioners release funds for home repairs",
+      "url": "https://www.transylvaniatimes.com/news/local_news/commissioners-release-funds-for-home-repairs/article_efd3ae48-2067-4f4d-b2c9-62d7d3d3f2d3.html"
+    },
+    "actions_taken": [
+      {
+        "amount": "",
+        "vote": "",
+        "what": "Construction contract for new courthouse signed and structural steel ordered",
+        "who": "County Commissioners"
+      },
+      {
+        "amount": "",
+        "vote": "",
+        "what": "Monthly commissioner meeting time change to 6 p.m. for second and fourth Mondays",
+        "who": "County Commissioners"
+      },
+      {
+        "amount": "$800,000",
+        "vote": "",
+        "what": "County health department authorized to apply for MacArthur Foundation grant",
+        "who": "County health department"
+      }
+    ],
+    "deadlines": [
+      {
+        "date": "2026-12-18",
+        "what": "County offices close at noon"
+      },
+      {
+        "date": "2026-12-24, 2026-12-25, 2026-12-28, 2027-01-01",
+        "what": "County offices closed for state holidays"
+      },
+      {
+        "date": "2027-01-01",
+        "what": "State shift of building inspections from fire marshal to Department of Labor effective"
+      }
+    ],
+    "money": [
+      {
+        "amount": "$25,600",
+        "fund": "Next six months collection",
+        "item": "Building permit and inspection fees to be remitted to NCDOL"
+      },
+      {
+        "amount": "$800,000",
+        "fund": "County health department",
+        "item": "MacArthur Foundation Together in Purpose grant for workforce development"
+      }
+    ],
+    "pending": [
+      {
+        "date": "",
+        "next_step": "Application submission for three-year expansion",
+        "what": "County health department grant application for Region 1 Workforce Development Collaboration expansion"
+      }
+    ],
+    "public_process": [
+      "Commissioners want the public to know the state may be responsible for building permit and inspection fee increases",
+      "New state law prohibits lithium-ion batteries in regular trash; safe disposal available at county recycling sites"
+    ],
+    "quotes": [],
+    "schedule_changes": [
+      "Monthly commissioner meetings on second and fourth Mondays now begin at 6 p.m., changed from 4 p.m. start time for second meeting"
+    ],
+    "watchlist_hits": [
+      "SNAP",
+      "courthouse",
+      "affordable housing"
+    ]
   }
 ]

@@ -527,6 +527,14 @@
     "title": "City Council Parks, Trails & Recreation Committee 2026-10-14: Agenda Packet",
     "url": "https://brevardnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7451,plainText=false)"
   },
+  "57e244d8fc3faefe": {
+    "body": "press",
+    "first_seen": "2026-12-18",
+    "kind": "notice",
+    "meeting_date": "2026-12-18",
+    "title": "Commissioners release funds for home repairs",
+    "url": "https://www.transylvaniatimes.com/news/local_news/commissioners-release-funds-for-home-repairs/article_efd3ae48-2067-4f4d-b2c9-62d7d3d3f2d3.html"
+  },
   "5862b5f0529a3ab2": {
     "body": "county",
     "first_seen": "2026-08-07",
@@ -614,6 +622,14 @@
     "meeting_date": "2026-10-26",
     "title": "Board of Commissioners October 26, 2026 (transcript)",
     "url": "https://vimeo.com/event/6295818"
+  },
+  "65fe875f4e5060c1": {
+    "body": "county",
+    "first_seen": "2026-12-18",
+    "kind": "notice",
+    "meeting_date": "2026-12-18",
+    "title": "County news and public notices",
+    "url": "https://www.transylvaniacounty.org/news"
   },
   "664722d9fa2eb53c": {
     "body": "city",
@@ -1190,6 +1206,14 @@
     "meeting_date": "2026-06-22",
     "title": "Commissioners minutes 06/22/26",
     "url": "https://www.transylvaniacounty.org/sites/default/files/departments/administration/minutes/2026-06-22%20reg%20mtg%20_%20PH.pdf"
+  },
+  "ec52d88939109b0f": {
+    "body": "press",
+    "first_seen": "2026-12-18",
+    "kind": "notice",
+    "meeting_date": "2026-12-18",
+    "title": "School board recognizes athletic achievements",
+    "url": "https://www.transylvaniatimes.com/education/school-board-recognizes-athletic-achievements/article_6a48edd9-d8fa-4f3d-bfc1-f4aebbeacd26.html"
   },
   "eed3218e04c0394c": {
     "body": "press",
