@@ -17011,5 +17011,49 @@
       "courthouse",
       "affordable housing"
     ]
+  },
+  {
+    "_extracted": "2026-12-22",
+    "_source": {
+      "body": "city",
+      "kind": "notice",
+      "meeting_date": "2026-12-28",
+      "title": "City Council Public Safety (Police & Fire) Committee 2026-12-28: Notice",
+      "url": "https://brevardnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7516,plainText=false)"
+    },
+    "actions_taken": [],
+    "deadlines": [],
+    "money": [],
+    "pending": [],
+    "public_process": [
+      "Meeting cancellation notice posted to website and bulletin board 12/22/2026",
+      "Notice forwarded to media and Sunshine List 12/22/2026"
+    ],
+    "quotes": [],
+    "schedule_changes": [
+      "Public Safety Committee regular meeting scheduled for Monday, December 28, 2026 at 3:30 PM has been canceled",
+      "Next regular meeting scheduled for Monday, January 25, 2027 at 3:30 PM"
+    ],
+    "watchlist_hits": []
+  },
+  {
+    "_extracted": "2026-12-22",
+    "_source": {
+      "body": "city",
+      "kind": "notice",
+      "meeting_date": "2026-12-28",
+      "title": "City Council Finance, Human Resources & Citizen Appointment Committee 2026-12-28: Notice",
+      "url": "https://brevardnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7517,plainText=false)"
+    },
+    "actions_taken": [],
+    "deadlines": [],
+    "money": [],
+    "pending": [],
+    "public_process": [],
+    "quotes": [],
+    "schedule_changes": [
+      "Finance, Human Resources & Citizen Appointment Committee regular meeting scheduled for Monday, December 28, 2026 at 11:00 AM has been canceled"
+    ],
+    "watchlist_hits": []
   }
 ]

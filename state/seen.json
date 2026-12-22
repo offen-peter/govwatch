@@ -495,6 +495,14 @@
     "title": "County news and public notices",
     "url": "https://www.transylvaniacounty.org/news"
   },
+  "4f07932bae29372d": {
+    "body": "city",
+    "first_seen": "2026-12-22",
+    "kind": "notice",
+    "meeting_date": "2026-12-28",
+    "title": "City Council Finance, Human Resources & Citizen Appointment Committee 2026-12-28: Notice",
+    "url": "https://brevardnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7517,plainText=false)"
+  },
   "4f5e5416cfee5e27": {
     "body": "county",
     "first_seen": "2026-08-06",
@@ -918,6 +926,14 @@
     "meeting_date": "2026-09-28",
     "title": "Board of Commissioners September 28, 2026 (transcript)",
     "url": "https://vimeo.com/event/6217361"
+  },
+  "a9a6dc14f8f994a0": {
+    "body": "city",
+    "first_seen": "2026-12-22",
+    "kind": "notice",
+    "meeting_date": "2026-12-28",
+    "title": "City Council Public Safety (Police & Fire) Committee 2026-12-28: Notice",
+    "url": "https://brevardnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7516,plainText=false)"
   },
   "ae670180090f18d0": {
     "body": "city",
