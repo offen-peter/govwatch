@@ -1,8 +1,8 @@
 {
   "failures": {
-    "city video": "Brevard City Council Meeting November 16, 2026: RuntimeError: yt-dlp audio download failed: WARNING: Post-Processor arguments given without specifying name. The arguments will be given to all post-processors WARNING: [youtube] fp7pvtBCEfs: Unable to download webpage: HTTP Error 429: Too Many Request",
-    "schools video": "TCS Board Meeting 11-16-2026: RuntimeError: yt-dlp audio download failed: WARNING: Post-Processor arguments given without specifying name. The arguments will be given to all post-processors WARNING: [youtube] EKgGcDtWyyk: Unable to download webpage: HTTP Error 429: Too Many Requests (caused by <HTTP"
+    "city video": "Brevard City Council Meeting November 16, 2026: RuntimeError: YouTube refused the caption request: WARNING: [youtube] Sign in to confirm you\u2019re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ.",
+    "schools video": "TCS Board Meeting 11-16-2026: RuntimeError: YouTube refused the caption request: WARNING: [youtube] Sign in to confirm you\u2019re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ. Whisper cannot re"
   },
   "mode": "transcribe",
-  "run": "2026-12-22T19:23:12"
+  "run": "2026-12-23T19:02:12"
 }
