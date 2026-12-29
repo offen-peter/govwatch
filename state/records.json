@@ -17055,5 +17055,40 @@
       "Finance, Human Resources & Citizen Appointment Committee regular meeting scheduled for Monday, December 28, 2026 at 11:00 AM has been canceled"
     ],
     "watchlist_hits": []
+  },
+  {
+    "_extracted": "2026-12-29",
+    "_source": {
+      "body": "city",
+      "kind": "agenda",
+      "meeting_date": "2027-01-06",
+      "title": "City Council Public Works & Utilities Committee 2027-01-06: Agenda",
+      "url": "https://brevardnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7525,plainText=false)"
+    },
+    "actions_taken": [],
+    "deadlines": [
+      {
+        "date": "2027-02-03",
+        "what": "Next Public Works & Utilities Committee meeting"
+      }
+    ],
+    "money": [],
+    "pending": [
+      {
+        "date": "",
+        "next_step": "Continue discussion",
+        "what": "New Stormwater Fee discussion"
+      }
+    ],
+    "public_process": [
+      "Public Comments section on agenda",
+      "Agenda posted to website and bulletin board on 12/29/2026",
+      "Agenda forwarded to media and Sunshine List on 12/29/2026"
+    ],
+    "quotes": [],
+    "schedule_changes": [],
+    "watchlist_hits": [
+      "stormwater"
+    ]
   }
 ]

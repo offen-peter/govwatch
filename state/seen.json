@@ -1079,6 +1079,14 @@
     "title": "County news and public notices",
     "url": "https://www.transylvaniacounty.org/news"
   },
+  "cba89b36995327d0": {
+    "body": "city",
+    "first_seen": "2026-12-29",
+    "kind": "agenda",
+    "meeting_date": "2027-01-06",
+    "title": "City Council Public Works & Utilities Committee 2027-01-06: Agenda",
+    "url": "https://brevardnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7525,plainText=false)"
+  },
   "cdbfec12bd2cc9e1": {
     "body": "city",
     "first_seen": "2026-11-21",
