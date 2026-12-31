@@ -17090,5 +17090,362 @@
     "watchlist_hits": [
       "stormwater"
     ]
+  },
+  {
+    "_extracted": "2026-12-31",
+    "_source": {
+      "body": "city",
+      "kind": "agenda",
+      "meeting_date": "2027-01-04",
+      "title": "City Council 2027-01-04: Agenda",
+      "url": "https://brevardnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7526,plainText=false)"
+    },
+    "actions_taken": [],
+    "deadlines": [
+      {
+        "date": "2027-01-04",
+        "what": "Regular City Council Meeting"
+      },
+      {
+        "date": "2026-12-31",
+        "what": "Agenda Posted"
+      }
+    ],
+    "money": [
+      {
+        "amount": "$250,000",
+        "fund": "Powell Bill",
+        "item": "Budget Amendment - Powell Bill"
+      },
+      {
+        "amount": "$3,000",
+        "fund": "Fire Department",
+        "item": "Budget Amendment - Fire Department donation"
+      }
+    ],
+    "pending": [
+      {
+        "date": "",
+        "next_step": "Public hearing date to be fixed",
+        "what": "Non-Contiguous Annexation - Magin and Noble Property, 160 Hampton Rd."
+      },
+      {
+        "date": "",
+        "next_step": "Public hearing date to be fixed",
+        "what": "Contiguous Annexation - Vergara & Cipriano Property, 1410 Old Hendersonville Hwy."
+      },
+      {
+        "date": "",
+        "next_step": "Council consideration",
+        "what": "Capital Project Establishment - Water Treatment Plant - 2nd Intake"
+      },
+      {
+        "date": "",
+        "next_step": "Council consideration",
+        "what": "Budget Amendment - Powell Bill - $250,000"
+      },
+      {
+        "date": "",
+        "next_step": "Council consideration",
+        "what": "Budget Amendment - Fire Department - $3,000 donation from First Citizens"
+      },
+      {
+        "date": "",
+        "next_step": "Council discussion",
+        "what": "Request for Modification to City of Brevard Extraterritorial Jurisdiction (ETJ)"
+      },
+      {
+        "date": "",
+        "next_step": "Council discussion",
+        "what": "MacArthur Foundation Together In Purpose Grant Letter of Intent"
+      },
+      {
+        "date": "",
+        "next_step": "Council consideration",
+        "what": "Public Art Application - 209 N. Caldwell St."
+      },
+      {
+        "date": "",
+        "next_step": "Council action",
+        "what": "NCLM Municipal Advocacy Goals and Designation of Voting Delegate"
+      },
+      {
+        "date": "",
+        "next_step": "Council consideration",
+        "what": "City of Brevard Legislative Requests"
+      },
+      {
+        "date": "",
+        "next_step": "Council action",
+        "what": "Accept DWR WEDG Grant Award - Norton Creek Stream Restoration Phase 1: Silversteen Dr. to Hwy. 64"
+      }
+    ],
+    "public_process": [
+      "Public Comments section on agenda",
+      "Livestreaming on City of Brevard YouTube channel",
+      "Agenda packet materials posted Thursday afternoon prior to Monday meeting on city website",
+      "Public hearings scheduled for two annexation requests"
+    ],
+    "quotes": [],
+    "schedule_changes": [],
+    "watchlist_hits": [
+      "capital improvement plan",
+      "public comment",
+      "agenda modification",
+      "open meetings"
+    ]
+  },
+  {
+    "_extracted": "2026-12-31",
+    "_source": {
+      "body": "city",
+      "kind": "agenda",
+      "meeting_date": "2027-01-04",
+      "title": "City Council 2027-01-04: Agenda Packet",
+      "url": "https://brevardnc.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7527,plainText=false)"
+    },
+    "actions_taken": [
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Adoption of Ordinance No. 2026-51 amending UDO Chapters 2, 3, 12 and 19 for no-impact home-based businesses",
+        "who": "Brevard City Council"
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Adoption of Ordinance No. 2026-52 amending Traffic Schedule - Right Turn Only, Probart/Caldwell Intersection",
+        "who": "Brevard City Council"
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Resolution 2026-60 directing City Clerk to investigate sufficiency of petition for annexation - Vergara & Cipriano, 1410 Old Hendersonville Hwy.",
+        "who": "Brevard City Council"
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Resolution 2026-61 directing City Clerk to investigate sufficiency of petition for annexation - Magin and Noble, 160 Hampton Rd.",
+        "who": "Brevard City Council"
+      },
+      {
+        "amount": "$5,000,000",
+        "vote": "unanimous",
+        "what": "Adoption of Ordinance No. 2026-53 capital project ordinance amending WWTP Improvements",
+        "who": "Brevard City Council"
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Approval of Ecusta Trail Advisory Board at-large member appointment to Finance Committee for further consideration",
+        "who": "Brevard City Council"
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Cancellation of December 21, 2026 City Council meeting",
+        "who": "Brevard City Council"
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Approval of 2027 City Council Meeting Schedule",
+        "who": "Brevard City Council"
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Denial of proposed rezoning at 84 Georgia Hill St. from NMX to GR8",
+        "who": "Brevard City Council"
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Adoption of Ordinance No. 2026-55 amending Chapter 5 of UDO regarding glazing and fenestration",
+        "who": "Brevard City Council"
+      },
+      {
+        "amount": "$250,000",
+        "vote": "unanimous",
+        "what": "Approval of Procurement Amendment 27-03 to increase General Fund expenditures Powell Bill by $250,000",
+        "who": "Brevard City Council"
+      },
+      {
+        "amount": "$3,000",
+        "vote": "unanimous",
+        "what": "Approval of Budget Amendment 27-04 to increase Fire Fund expenditures and revenues by $3,000 from First Citizens donation",
+        "who": "Brevard City Council"
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Resolution 2027-XX setting public hearing date for annexation - Magin and Noble property",
+        "who": "Brevard City Council"
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Resolution 2027-XX setting public hearing date for annexation - Vergara & Cipriano property",
+        "who": "Brevard City Council"
+      },
+      {
+        "amount": "$5,201,490",
+        "vote": "unanimous",
+        "what": "Capital Project Ordinance establishing Water Treatment Plant 2nd Intake project",
+        "who": "Brevard City Council"
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Resolution 2027-XX adopting ETJ Removal Policy",
+        "who": "Brevard City Council"
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Ordinance 2027-XX modifying ETJ boundary removing 55 Grey Havens Drive",
+        "who": "Brevard City Council"
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Resolution 2027-XX approving mural at 209 N Caldwell Street",
+        "who": "Brevard City Council"
+      },
+      {
+        "amount": "",
+        "vote": "unanimous",
+        "what": "Resolution 2027-XX enumerating City's preferred legislative priorities for NCLM",
+        "who": "Brevard City Council"
+      },
+      {
+        "amount": "$436,600",
+        "vote": "unanimous",
+        "what": "Resolution 2027-XX accepting Water Resources Development Grant award for Norton Creek restoration",
+        "who": "Brevard City Council"
+      }
+    ],
+    "deadlines": [
+      {
+        "date": "2027-01-14",
+        "what": "Letter of Intent due to MacArthur Foundation for Together In Purpose grant"
+      },
+      {
+        "date": "2027-01-19",
+        "what": "Public hearing on annexation - Magin and Noble property"
+      },
+      {
+        "date": "2027-01-19",
+        "what": "Public hearing on annexation - Vergara & Cipriano property"
+      },
+      {
+        "date": "2027-02-09",
+        "what": "Full MacArthur Foundation grant application due"
+      },
+      {
+        "date": "2027-10-31",
+        "what": "Matching funds deadline for Water Resources Development Grant"
+      }
+    ],
+    "money": [
+      {
+        "amount": "$5,000,000",
+        "fund": "State Revolving Fund - principal forgiveness",
+        "item": "WWTP Improvements capital project amendment"
+      },
+      {
+        "amount": "$250,000",
+        "fund": "Fund balance - streets and paving",
+        "item": "Powell Bill paving projects"
+      },
+      {
+        "amount": "$3,000",
+        "fund": "Fire Fund",
+        "item": "Fire Department donation from First Citizens"
+      },
+      {
+        "amount": "$5,201,490",
+        "fund": "$5,151,118 grant + $50,372 revolving loan",
+        "item": "Water Treatment Plant 2nd Intake installation"
+      },
+      {
+        "amount": "$405,328",
+        "fund": "MacArthur Foundation grant pending",
+        "item": "Police Social Worker position estimated costs (3 years)"
+      },
+      {
+        "amount": "$436,600",
+        "fund": "NCDEQ Water Resources Development Grant",
+        "item": "Norton Creek Stream Restoration Phase 1 grant award"
+      },
+      {
+        "amount": "$108,656.81",
+        "fund": "Tax revenues",
+        "item": "Tax Settlement Report November 2026"
+      }
+    ],
+    "pending": [
+      {
+        "date": "",
+        "next_step": "Planning Board review and recommendation",
+        "what": "ETJ removal request and policy - sent to Planning Board for further review and recommendation"
+      },
+      {
+        "date": "2027-01-19",
+        "next_step": "Council vote on including City as partner in full grant application",
+        "what": "MacArthur Foundation Together In Purpose grant - letter of intent"
+      },
+      {
+        "date": "2027-01-19",
+        "next_step": "Council approval of formal document following feedback",
+        "what": "City of Brevard Legislative Requests"
+      },
+      {
+        "date": "2027-01-19",
+        "next_step": "Public hearing",
+        "what": "Public hearing on annexation - Magin and Noble property"
+      },
+      {
+        "date": "2027-01-19",
+        "next_step": "Public hearing",
+        "what": "Public hearing on annexation - Vergara & Cipriano property"
+      }
+    ],
+    "public_process": [
+      "Public comment period held on December 7, 2026 for proposed UDO amendments on no-impact home-based businesses with no public participation",
+      "Public hearing held on December 7, 2026 for proposed UDO amendments on glazing and fenestration",
+      "Public notice for ETJ removal request includes property signs and notification to abutting property owners by first-class mail 10-25 days before public hearing",
+      "Public notice for annexation proceedings includes publication in Transylvania Times at least 10 days prior to public hearing",
+      "Planning Board review required for ETJ removal requests and annexations before public hearing",
+      "Downtown Master Plan Implementation and Downtown Advisory Committee reviewed and approved public art mural application before Council consideration",
+      "Agenda posted on City website December 31, 2026",
+      "Meeting livestreamed on City of Brevard YouTube channel",
+      "Agenda materials posted on City website Thursday prior to Monday meeting",
+      "Closed sessions held for pending litigation and personnel matters with minutes authorized to be sealed"
+    ],
+    "quotes": [
+      {
+        "speaker": "Rodney Locks",
+        "text": "We need a code enforcement officer to ensure UDO is implemented as intended."
+      },
+      {
+        "speaker": "Andrea Gately",
+        "text": "Kennels and multi-dog enclosures on empty lot violate UDO Table 2.2A requirements."
+      },
+      {
+        "speaker": "Doug Powell",
+        "text": "December 7, 1941 is a day that will live in infamy in our nation."
+      }
+    ],
+    "schedule_changes": [
+      "December 21, 2026 City Council meeting cancelled"
+    ],
+    "watchlist_hits": [
+      "affordable housing",
+      "homelessness",
+      "stormwater",
+      "capital improvement plan"
+    ]
   }
 ]
